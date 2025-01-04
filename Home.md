@@ -2,24 +2,24 @@
 From Archaic Pixels
 
 
-					Jump to:					[navigation](http:), 					[search](http:)
+					Jump to:					navigation, 					search
 
 ## Contents
 
-[1_Game_Development](http:)
+1 Game Development
 
-[1.1_HuC_(Compiler)](http:)
-[1.2_PCEAS_(Assembler)](http:)
-
-
-[2_Compendium](http:)
-
-[2.1_Hardware](http:)
-[2.2_Emulation](http:)
-[2.3_Software](http:)
+1.1 HuC (Compiler)
+1.2 PCEAS (Assembler)
 
 
-[3_Notable_Contributors](http:)
+2 Compendium
+
+2.1 Hardware
+2.2 Emulation
+2.3 Software
+
+
+3 Notable Contributors
 
 
 # Game Development
@@ -27,76 +27,76 @@ From Archaic Pixels
 ### Setup
 
 
- [](http:) 
- [HuC_Setup](http:)
+  
+ [HuC Setup](HuC_Setup)
 
- [](http:) 
- [Small_C_Info](http:)
+  
+ [Small C Info](Small_C_Info)
 
- [](http:) 
- [Pragmas](http:)
+  
+ [Pragmas](Pragmas)
 
- [](http:) 
- [HuC_Header_File](http:)
+  
+ [HuC Header File](HuC_Header_File)
 
 ### Functions
 
 
- [](http:) 
- [Function_Index](http:)
+  
+ [Function Index](Function_Index)
 
- [](http:) 
- [Full_Function_List](http:)
-
-
+  
+ [Full Function List](Full_Function_List)
 
 
- [](http:) 
- [Video_Functions](http:)
-
- [](http:) 
- [Palette_Functions](http:)
-
- [](http:) 
- [Font_Functions](http:)
-
- [](http:) 
- [Text_Output_Functions](http:)
-
- [](http:) 
- [String_Functions](http:)
 
 
- [](http:) 
- [Tile_and_Map_Functions](http:)
+  
+ [Video Functions](Video_Functions)
 
- [](http:) 
- [Pixel_Graphics_Functions](http:)
+  
+ [Palette Functions](Palette_Functions)
 
- [](http:) 
- [Sprite_Functions](http:)
+  
+ [Font Functions](Font_Functions)
 
- [](http:) 
- [Gamepad_Functions](http:)
+  
+ [Text Output Functions](Text_Output_Functions)
 
- [](http:) 
- [Mouse_Functions](http:)
+  
+ [String Functions](String_Functions)
 
 
- [](http:) 
- [Backup_RAM_Functions](http:)
+  
+ [Tile and Map Functions](Tile_and_Map_Functions)
 
- [](http:) 
- [CDROM_Functions](http:)
+  
+ [Pixel Graphics Functions](Pixel_Graphics_Functions)
 
- [](http:) 
- [ADPCM_Functions](http:)
+  
+ [Sprite Functions](Sprite_Functions)
 
- [](http:) 
- [Arcade_Card_Functions](http:)
+  
+ [Gamepad Functions](Gamepad_Functions)
 
- [](http:) 
- [Misc_Functions](http:)
+  
+ [Mouse Functions](Mouse_Functions)
+
+
+  
+ [Backup RAM Functions](Backup_RAM_Functions)
+
+  
+ [CDROM Functions](CDROM_Functions)
+
+  
+ [ADPCM Functions](ADPCM_Functions)
+
+  
+ [Arcade Card Functions](Arcade_Card_Functions)
+
+  
+ [Misc Functions](Misc_Functions)
 
 
 
@@ -105,315 +105,315 @@ From Archaic Pixels
 ### Programming
 
 
- [](http:) 
- [PCEAS_Setup](http:)
+  
+ [PCEAS Setup](PCEAS_Setup)
 
- [](http:) 
- [Operand_Syntax](http:)
+  
+ [Operand Syntax](Operand_Syntax)
 
- [](http:) 
- [Pragmas](http:)
+  
+ [Pragmas](Pragmas)
 
 
- [](http:) 
- [PCEAS_Startup_File](http:)
+  
+ [PCEAS Startup File](PCEAS_Startup_File)
 
- [](http:) 
- [Magic_Kit_Macros](http:)
+  
+ [Magic Kit Macros](Magic_Kit_Macros)
 
 ### HuC6280 Instruction Set
 
 
- [Quick_Instruction_Set_List](http:)
+ [Quick Instruction Set List](Quick_Instruction_Set_List)
 
- [_Full_Instruction_Set](http:)
+ [Full Instruction Set](Full_Instruction_Set)
 
 
 
 
- [adc](http:) 
- [Add_With_Carry_(ADC)](http:)
+ [adc](adc) 
+ [Add With Carry (ADC)](Add_With_Carry_(ADC))
 
- [and](http:) 
- [And_Accumulator_with_Memory_(AND)](http:)
+ [and](and) 
+ [And Accumulator with Memory (AND)](And_Accumulator_with_Memory_(AND))
 
- [asl](http:) 
- [Accumulator_Shift_Left_(ASL)](http:)
+ [asl](asl) 
+ [Accumulator Shift Left (ASL)](Accumulator_Shift_Left_(ASL))
 
- [bbri](http:) 
- [Branch_on_Bit_Reset_(BBRi)](http:)
+ [bbri](bbri) 
+ [Branch on Bit Reset (BBRi)](Branch_on_Bit_Reset_(BBRi))
 
- [bbsi](http:) 
- [Branch_on_Bit_Set_(BBSi)](http:)
+ [bbsi](bbsi) 
+ [Branch on Bit Set (BBSi)](Branch_on_Bit_Set_(BBSi))
 
 
- [bcc](http:) 
- [Branch_on_Carry_Clear_(BCC)](http:)
+ [bcc](bcc) 
+ [Branch on Carry Clear (BCC)](Branch_on_Carry_Clear_(BCC))
 
- [bcs](http:) 
- [Branch_on_Carry_Set_(BCS)](http:)
+ [bcs](bcs) 
+ [Branch on Carry Set (BCS)](Branch_on_Carry_Set_(BCS))
 
- [beq](http:) 
- [Branch_on_Equal_(BEQ)](http:)
+ [beq](beq) 
+ [Branch on Equal (BEQ)](Branch_on_Equal_(BEQ))
 
- [bit](http:) 
- [Test_Memory_Bits_against_Accumulator_(BIT)](http:)
+ [bit](bit) 
+ [Test Memory Bits against Accumulator (BIT)](Test_Memory_Bits_against_Accumulator_(BIT))
 
- [bmi](http:) 
- [Branch_on_Minus_(BMI)](http:)
+ [bmi](bmi) 
+ [Branch on Minus (BMI)](Branch_on_Minus_(BMI))
 
 
- [bne](http:) 
- [Branch_on_Not_Equal_(BNE)](http:)
+ [bne](bne) 
+ [Branch on Not Equal (BNE)](Branch_on_Not_Equal_(BNE))
 
- [bpl](http:) 
- [Branch_on_Plus_(BPL)](http:)
+ [bpl](bpl) 
+ [Branch on Plus (BPL)](Branch_on_Plus_(BPL))
 
- [bra](http:) 
- [Branch_Always_(BRA)](http:)
+ [bra](bra) 
+ [Branch Always (BRA)](Branch_Always_(BRA))
 
- [brk](http:) 
- [Break_(BRK)](http:)
+ [brk](brk) 
+ [Break (BRK)](Break_(BRK))
 
- [bsr](http:) 
- [Branch_to_Subroutine_(BSR)](http:)
+ [bsr](bsr) 
+ [Branch to Subroutine (BSR)](Branch_to_Subroutine_(BSR))
 
 
- [bvc](http:) 
- [Branch_if_Overflow_Clear_(BVC)](http:)
+ [bvc](bvc) 
+ [Branch if Overflow Clear (BVC)](Branch_if_Overflow_Clear_(BVC))
 
- [bvs](http:) 
- [Branch_if_Overflow_Set_(BVS)](http:)
+ [bvs](bvs) 
+ [Branch if Overflow Set (BVS)](Branch_if_Overflow_Set_(BVS))
 
- [cla](http:) 
- [Clear_Accumulator_(CLA)](http:)
+ [cla](cla) 
+ [Clear Accumulator (CLA)](Clear_Accumulator_(CLA))
 
- [clc](http:) 
- [Clear_Carry_Flag_(CLC)](http:)
+ [clc](clc) 
+ [Clear Carry Flag (CLC)](Clear_Carry_Flag_(CLC))
 
- [cld](http:) 
- [Clear_Decimal_Flag_(CLD)](http:)
+ [cld](cld) 
+ [Clear Decimal Flag (CLD)](Clear_Decimal_Flag_(CLD))
 
 
- [cli](http:) 
- [Clear_Interrupt_Disable_Flag_(CLI)](http:)
+ [cli](cli) 
+ [Clear Interrupt Disable Flag (CLI)](Clear_Interrupt_Disable_Flag_(CLI))
 
- [clv](http:) 
- [Clear_Overflow_Flag_(CLV)](http:)
+ [clv](clv) 
+ [Clear Overflow Flag (CLV)](Clear_Overflow_Flag_(CLV))
 
- [clx](http:) 
- [Clear_X_Register_(CLX)](http:)
+ [clx](clx) 
+ [Clear X Register (CLX)](Clear_X_Register_(CLX))
 
- [cly](http:) 
- [Clear_Y_Register_(CLY)](http:)
+ [cly](cly) 
+ [Clear Y Register (CLY)](Clear_Y_Register_(CLY))
 
- [cmp](http:) 
- [Compare_Accumulator_with_Memory_(CMP)](http:)
+ [cmp](cmp) 
+ [Compare Accumulator with Memory (CMP)](Compare_Accumulator_with_Memory_(CMP))
 
 
- [cpx](http:) 
- [Compare_X_Register_with_Memory_(CPX)](http:)
+ [cpx](cpx) 
+ [Compare X Register with Memory (CPX)](Compare_X_Register_with_Memory_(CPX))
 
- [cpy](http:) 
- [Compare_Y_Register_with_Memory_(CPY)](http:)
+ [cpy](cpy) 
+ [Compare Y Register with Memory (CPY)](Compare_Y_Register_with_Memory_(CPY))
 
- [csh](http:) 
- [Change_Speed_High_(CSH)](http:)
+ [csh](csh) 
+ [Change Speed High (CSH)](Change_Speed_High_(CSH))
 
- [csl](http:) 
- [Change_Speed_Low_(CSL)](http:)
+ [csl](csl) 
+ [Change Speed Low (CSL)](Change_Speed_Low_(CSL))
 
- [dec](http:) 
- [Decrement_(DEC)](http:)
+ [dec](dec) 
+ [Decrement (DEC)](Decrement_(DEC))
 
 
- [dex](http:) 
- [Decrement_X_(DEX)](http:)
+ [dex](dex) 
+ [Decrement X (DEX)](Decrement_X_(DEX))
 
- [dey](http:) 
- [Decrement_Y_(DEY)](http:)
+ [dey](dey) 
+ [Decrement Y (DEY)](Decrement_Y_(DEY))
 
- [eor](http:) 
- [Exclusive_OR_Accumulator_with_Memory_(EOR)](http:)
+ [eor](eor) 
+ [Exclusive OR Accumulator with Memory (EOR)](Exclusive_OR_Accumulator_with_Memory_(EOR))
 
- [inc](http:) 
- [Increment_(INC)](http:)
+ [inc](inc) 
+ [Increment (INC)](Increment_(INC))
 
- [inx](http:) 
- [Increment_X_(INX)](http:)
+ [inx](inx) 
+ [Increment X (INX)](Increment_X_(INX))
 
 
- [iny](http:) 
- [Increment_Y_(INY)](http:)
+ [iny](iny) 
+ [Increment Y (INY)](Increment_Y_(INY))
 
- [jmp](http:) 
- [Jump_(JMP)](http:)
+ [jmp](jmp) 
+ [Jump (JMP)](Jump_(JMP))
 
- [jsr](http:) 
- [Jump_to_Subroutine_(JSR)](http:)
+ [jsr](jsr) 
+ [Jump to Subroutine (JSR)](Jump_to_Subroutine_(JSR))
 
- [lda](http:) 
- [Load_Accumulator_from_Memory_(LDA)](http:)
+ [lda](lda) 
+ [Load Accumulator from Memory (LDA)](Load_Accumulator_from_Memory_(LDA))
 
- [ldx](http:) 
- [Load_X_Register_from_Memory_(LDX)](http:)
+ [ldx](ldx) 
+ [Load X Register from Memory (LDX)](Load_X_Register_from_Memory_(LDX))
 
 
- [ldy](http:) 
- [Load_Y_Register_from_Memory_(LDY)](http:)
+ [ldy](ldy) 
+ [Load Y Register from Memory (LDY)](Load_Y_Register_from_Memory_(LDY))
 
- [lsr](http:) 
- [Logical_Shift_Memory_or_Accumulator_Right_(LSR)](http:)
+ [lsr](lsr) 
+ [Logical Shift Memory or Accumulator Right (LSR)](Logical_Shift_Memory_or_Accumulator_Right_(LSR))
 
- [nop](http:) 
- [No_Operation_(NOP)](http:)
+ [nop](nop) 
+ [No Operation (NOP)](No_Operation_(NOP))
 
- [ora](http:) 
- [Or_Accumulator_with_Memory_(ORA)](http:)
+ [ora](ora) 
+ [Or Accumulator with Memory (ORA)](Or_Accumulator_with_Memory_(ORA))
 
- [pha](http:) 
- [Push_Accumulator_(PHA)](http:)
+ [pha](pha) 
+ [Push Accumulator (PHA)](Push_Accumulator_(PHA))
 
 
- [php](http:) 
- [Push_Processor_Status_Register_(PHP)](http:)
+ [php](php) 
+ [Push Processor Status Register (PHP)](Push_Processor_Status_Register_(PHP))
 
- [phx](http:) 
- [Push_X_Register_(PHX)](http:)
+ [phx](phx) 
+ [Push X Register (PHX)](Push_X_Register_(PHX))
 
- [phy](http:) 
- [Push_Y_Register_(PHY)](http:)
+ [phy](phy) 
+ [Push Y Register (PHY)](Push_Y_Register_(PHY))
 
- [pla](http:) 
- [Pull_Accumulator_(PLA)](http:)
+ [pla](pla) 
+ [Pull Accumulator (PLA)](Pull_Accumulator_(PLA))
 
- [plp](http:) 
- [Pull_Processor_Status_Register_(PLP)](http:)
+ [plp](plp) 
+ [Pull Processor Status Register (PLP)](Pull_Processor_Status_Register_(PLP))
 
 
- [plx](http:) 
- [Pull_X_Register_(PLX)](http:)
+ [plx](plx) 
+ [Pull X Register (PLX)](Pull_X_Register_(PLX))
 
- [ply](http:) 
- [Pull_Y_Register_(PLY)](http:)
+ [ply](ply) 
+ [Pull Y Register (PLY)](Pull_Y_Register_(PLY))
 
- [rmbi](http:) 
- [Reset_Memory_Bit_i_(RMBi)](http:)
+ [rmbi](rmbi) 
+ [Reset Memory Bit i (RMBi)](Reset_Memory_Bit_i_(RMBi))
 
- [rol](http:) 
- [Rotate_Memory_or_Accumulator_Left_(ROL)](http:)
+ [rol](rol) 
+ [Rotate Memory or Accumulator Left (ROL)](Rotate_Memory_or_Accumulator_Left_(ROL))
 
- [ror](http:) 
- [Rotate_Memory_or_Accumulator_Right_(ROR)](http:)
+ [ror](ror) 
+ [Rotate Memory or Accumulator Right (ROR)](Rotate_Memory_or_Accumulator_Right_(ROR))
 
 
- [rti](http:) 
- [Return_from_Interrupt_(RTI)](http:)
+ [rti](rti) 
+ [Return from Interrupt (RTI)](Return_from_Interrupt_(RTI))
 
- [rts](http:) 
- [Return_from_Subroutine_(RTS)](http:)
+ [rts](rts) 
+ [Return from Subroutine (RTS)](Return_from_Subroutine_(RTS))
 
- [sax](http:) 
- [Swap_Accumulator_and_X_Register_(SAX)](http:)
+ [sax](sax) 
+ [Swap Accumulator and X Register (SAX)](Swap_Accumulator_and_X_Register_(SAX))
 
- [say](http:) 
- [Swap_Accumulator_and_Y_Register_(SAY)](http:)
+ [say](say) 
+ [Swap Accumulator and Y Register (SAY)](Swap_Accumulator_and_Y_Register_(SAY))
 
- [sbc](http:) 
- [Subtract_with_Borrow_from_Accumulator_(SBC)](http:)
+ [sbc](sbc) 
+ [Subtract with Borrow from Accumulator (SBC)](Subtract_with_Borrow_from_Accumulator_(SBC))
 
 
- [sec](http:) 
- [Set_Carry_Flag_(SEC)](http:)
+ [sec](sec) 
+ [Set Carry Flag (SEC)](Set_Carry_Flag_(SEC))
 
- [sed](http:) 
- [Set_Decimal_Mode_Flag_(SED)](http:)
+ [sed](sed) 
+ [Set Decimal Mode Flag (SED)](Set_Decimal_Mode_Flag_(SED))
 
- [sei](http:) 
- [Set_Interrupt_Disable_Flag_(SEI)](http:)
+ [sei](sei) 
+ [Set Interrupt Disable Flag (SEI)](Set_Interrupt_Disable_Flag_(SEI))
 
- [set](http:) 
- [Set_T_Flag_(SET)](http:)
+ [set](set) 
+ [Set T Flag (SET)](Set_T_Flag_(SET))
 
- [smbi](http:) 
- [Set_Memory_Bit_i_(SMBi)](http:)
+ [smbi](smbi) 
+ [Set Memory Bit i (SMBi)](Set_Memory_Bit_i_(SMBi))
 
 
- [st0](http:) 
- [Store_HuC6270_No._0_(ST0)](http:)
+ [st0](st0) 
+ [Store HuC6270 No. 0 (ST0)](Store_HuC6270_No._0_(ST0))
 
- [st1](http:) 
- [Store_HuC6270_No._1_(ST1)](http:)
+ [st1](st1) 
+ [Store HuC6270 No. 1 (ST1)](Store_HuC6270_No._1_(ST1))
 
- [st2](http:) 
- [Store_HuC6270_No._2_(ST2)](http:)
+ [st2](st2) 
+ [Store HuC6270 No. 2 (ST2)](Store_HuC6270_No._2_(ST2))
 
- [sta](http:) 
- [Store_Accumulator_to_Memory_(STA)](http:)
+ [sta](sta) 
+ [Store Accumulator to Memory (STA)](Store_Accumulator_to_Memory_(STA))
 
- [stx](http:) 
- [Store_X_Register_to_Memory_(STX)](http:)
+ [stx](stx) 
+ [Store X Register to Memory (STX)](Store_X_Register_to_Memory_(STX))
 
 
- [sty](http:) 
- [Store_Y_Register_to_Memory_(STY)](http:)
+ [sty](sty) 
+ [Store Y Register to Memory (STY)](Store_Y_Register_to_Memory_(STY))
 
- [stz](http:) 
- [Store_Zero_to_Memory_(STZ)](http:)
+ [stz](stz) 
+ [Store Zero to Memory (STZ)](Store_Zero_to_Memory_(STZ))
 
- [sxy](http:) 
- [Swap_X_and_Y_Registers_(SXY)](http:)
+ [sxy](sxy) 
+ [Swap X and Y Registers (SXY)](Swap_X_and_Y_Registers_(SXY))
 
- [tai](http:) 
- [Transfer_Alternate_Increment_(TAI)](http:)
+ [tai](tai) 
+ [Transfer Alternate Increment (TAI)](Transfer_Alternate_Increment_(TAI))
 
- [tami](http:) 
- [Transfer_Accumulator_to_MPRi_(TAMi)](http:)
+ [tami](tami) 
+ [Transfer Accumulator to MPRi (TAMi)](Transfer_Accumulator_to_MPRi_(TAMi))
 
 
- [tax](http:) 
- [Transfer_Accumulator_to_X_Register_(TAX)](http:)
+ [tax](tax) 
+ [Transfer Accumulator to X Register (TAX)](Transfer_Accumulator_to_X_Register_(TAX))
 
- [tay](http:) 
- [Transfer_Accumulator_to_Y_Register_(TAY)](http:)
+ [tay](tay) 
+ [Transfer Accumulator to Y Register (TAY)](Transfer_Accumulator_to_Y_Register_(TAY))
 
- [tdd](http:) 
- [Transfer_Decrement_Decrement_(TDD)](http:)
+ [tdd](tdd) 
+ [Transfer Decrement Decrement (TDD)](Transfer_Decrement_Decrement_(TDD))
 
- [tia](http:) 
- [Transfer_Increment_Alternate_(TIA)](http:)
+ [tia](tia) 
+ [Transfer Increment Alternate (TIA)](Transfer_Increment_Alternate_(TIA))
 
- [tii](http:) 
- [Transfer_Increment_Increment_(TII)](http:)
+ [tii](tii) 
+ [Transfer Increment Increment (TII)](Transfer_Increment_Increment_(TII))
 
 
- [tin](http:) 
- [Transfer_Increment_None_(TIN)](http:)
+ [tin](tin) 
+ [Transfer Increment None (TIN)](Transfer_Increment_None_(TIN))
 
- [tmai](http:) 
- [Transfer_MPRi_to_Accumulator_(TMAi)](http:)
+ [tmai](tmai) 
+ [Transfer MPRi to Accumulator (TMAi)](Transfer_MPRi_to_Accumulator_(TMAi))
 
- [trb](http:) 
- [Test_and_Reset_Memory_Bits_Against_Accumulator_(TRB)](http:)
+ [trb](trb) 
+ [Test and Reset Memory Bits Against Accumulator (TRB)](Test_and_Reset_Memory_Bits_Against_Accumulator_(TRB))
 
- [tsb](http:) 
- [Test_and_Set_Memory_Bits_Against_Accumulator_(TSB)](http:)
+ [tsb](tsb) 
+ [Test and Set Memory Bits Against Accumulator (TSB)](Test_and_Set_Memory_Bits_Against_Accumulator_(TSB))
 
- [tst](http:) 
- [Test_and_Reset_Memory_Bits_(TST)](http:)
+ [tst](tst) 
+ [Test and Reset Memory Bits (TST)](Test_and_Reset_Memory_Bits_(TST))
 
 
- [tsx](http:) 
- [Transfer_Stack_Pointer_to_X_Register_(TSX)](http:)
+ [tsx](tsx) 
+ [Transfer Stack Pointer to X Register (TSX)](Transfer_Stack_Pointer_to_X_Register_(TSX))
 
- [txa](http:) 
- [Transfer_X_Register_to_Accumulator_(TXA)](http:)
+ [txa](txa) 
+ [Transfer X Register to Accumulator (TXA)](Transfer_X_Register_to_Accumulator_(TXA))
 
- [txs](http:) 
- [Transfer_X_Register_to_Stack_Pointer_(TXS)](http:)
+ [txs](txs) 
+ [Transfer X Register to Stack Pointer (TXS)](Transfer_X_Register_to_Stack_Pointer_(TXS))
 
- [tya](http:) 
- [Transfer_Y_Register_to_Accumulator_(TYA)](http:)
+ [tya](tya) 
+ [Transfer Y Register to Accumulator (TYA)](Transfer_Y_Register_to_Accumulator_(TYA))
 
 
 
@@ -438,60 +438,60 @@ From Archaic Pixels
 
 
 
-[Consoles](http:)
+[Consoles](Consoles)
 
 
 
-*  [HuC6260](http:) (VCE)
+*  [HuC6260](HuC6260) (VCE)
 
-*  [HuC6270](http:) (VDC)
+*  [HuC6270](HuC6270) (VDC)
 
-*  [HuC6280](http:) (CPU)
+*  [HuC6280](HuC6280) (CPU)
 
-*  [HuC6202](http:) (VPC) (Super Grafx only)
+*  [HuC6202](HuC6202) (VPC) (Super Grafx only)
 
-*  [74157](http:) (Gamepad Decoder IC)
+*  [74157](74157) (Gamepad Decoder IC)
 
-*  [74163](http:) (Gamepad Turbo Feature IC)
+*  [74163](74163) (Gamepad Turbo Feature IC)
 
-*  [MSM5205](http:) (ADPCM Decoder)
-
-
-
-*  [Memory_Map](http:)
-
-*  [HuCard_Port](http:)
-
-*  [Expansion_Port](http:)
-
-*  [Controller_Port](http:)
+*  [MSM5205](MSM5205) (ADPCM Decoder)
 
 
 
- [Controllers](http:)
-*  [Turbo_Pad](http:)
+*  [Memory Map](Memory_Map)
 
-*  [Avenue_Pad_3](http:)
+*  [HuCard Port](HuCard_Port)
 
-*  [Avenue_Pad_6](http:)
+*  [Expansion Port](Expansion_Port)
 
-*  [Pachinko_Controller](http:)
-
-*  [HuCard](http:)
-
-*  [System_Card](http:)
-
-*  [Arcade_Card](http:)
-
-*  [Super_CD·ROM²](http:)
-
-*  [Memory_Backup_Devices](http:)
+*  [Controller Port](Controller_Port)
 
 
 
-*  [Add_an_RGB_Output](http:)
+ [Controllers](Controllers)
+*  [Turbo Pad](Turbo_Pad)
 
-*  [Add_a_Region_Switch](http:)
+*  [Avenue Pad 3](Avenue_Pad_3)
+
+*  [Avenue Pad 6](Avenue_Pad_6)
+
+*  [Pachinko Controller](Pachinko_Controller)
+
+*  [HuCard](HuCard)
+
+*  [System Card](System_Card)
+
+*  [Arcade Card](Arcade_Card)
+
+*  [Super CD·ROM²](Super_CD·ROM²)
+
+*  [Memory Backup Devices](Memory_Backup_Devices)
+
+
+
+*  [Add an RGB Output](Add_an_RGB_Output)
+
+*  [Add a Region Switch](Add_a_Region_Switch)
 
 
 ### PC-FX
@@ -502,54 +502,54 @@ From Archaic Pixels
 
 
 
-*  [HuC6230](http:) (SOUNDBOX)
+*  [HuC6230](HuC6230) (SOUNDBOX)
 
-*  [HuC6261](http:) (VCE)
+*  [HuC6261](HuC6261) (VCE)
 
-*  [HuC6270](http:) (VDC)
+*  [HuC6270](HuC6270) (VDC)
 
-*  [HuC6271](http:) (RAINBOW)
+*  [HuC6271](HuC6271) (RAINBOW)
 
-*  [HuC6272](http:) (KING)
+*  [HuC6272](HuC6272) (KING)
 
-*  [HuC6273](http:) (3D)
+*  [HuC6273](HuC6273) (3D)
 
-*  [V810](http:) (CPU)
+*  [V810](V810) (CPU)
 
-*  [MSM6258](http:) (ADPCM)
+*  [MSM6258](MSM6258) (ADPCM)
 
 
 
-*  [PC-FXGA](http:) (Development Kit) 
+*  [PC-FXGA](PC-FXGA) (Development Kit) 
 
-*  [PC-FX_BIOS](http:)
+*  [PC-FX BIOS](PC-FX_BIOS)
 
 
 
 
 
 ## Emulation
-*  [Magic_Engine](http:)
+*  [Magic Engine](Magic_Engine)
 
-*  [Mednafen](http:)
+*  [Mednafen](Mednafen)
 
-*  [Hu-Go!](http:)
+*  [Hu-Go!](Hu-Go!)
 
-*  [Ootake](http:)
+*  [Ootake](Ootake)
 
-*  [pcejin](http:)
+*  [pcejin](pcejin)
 
-*  [TGEmu](http:)
+*  [TGEmu](TGEmu)
 
 
 
 
 ## Software
-*  [System_Card](http:)
+*  [System Card](System_Card)
 
-*  [Arcade_Card](http:)
+*  [Arcade Card](Arcade_Card)
 
-*  [Games](http:)
+*  [Games](Games)
 
 
 
@@ -632,5 +632,5 @@ Transclusion expansion time report (%,ms,calls,template)
 <!-- Saved in parser cache with key ap2:pcache:idhash:1-0!*!0!!en!5!* and timestamp 20210922233823 and revision id 13447
  -->
  
-						Retrieved from "[http://archaicpixels.com/index.php?title=Main_Page&amp;oldid=13447](http:)"					
+						Retrieved from "[http://archaicpixels.com/index.php?title=Main_Page&amp;oldid=13447](http://archaicpixels.com/index.php?title=Main_Page&amp;oldid=13447)"					
  
