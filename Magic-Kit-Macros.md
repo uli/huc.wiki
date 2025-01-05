@@ -6,8 +6,16 @@ Documentation](http://www.magicengine.com/mkit/doc.html)
 
 The names of macros in the documentation are in all uppercase letters.
 When using them, they should start with a period and be all lower case.
-\[pre\]\[font=normal\] Example: macro name: CODE used in code
-as: \[font=mono\].code\[/font\] \[/font\]\[/pre\]
+
+Example :
+
+         .if DEBUG
+           ldx   #0
+           ldy   #4
+           print "entering main loop..."
+          .endif
+     loop:
+          ...
 
 # Conditional
 
