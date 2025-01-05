@@ -2,13 +2,13 @@
 
 ## ad_reset
 
-| \[color=green\]void\[/color\] ad_reset(\[color=green\]void\[/color\]); \[b\]\[ 3.02+ \]\[/b\] |
+| void ad_reset(void); \[ 3.02+ \] |
 |----|
 | ` Resets ADPCM hardware.` |
 
 ## ad_stop
 
-| \[color=green\]void\[/color\] ad_stop(\[color=green\]void\[/color\]); \[b\]\[ 3.21+ \]\[/b\] |
+| void ad_stop(void); \[ 3.21+ \] |
 |----|
 | ` Stop playing adpcm.` |
 
@@ -17,8 +17,8 @@
 <table>
 <thead>
 <tr>
-<th><p>[color=blue]int[/color] ad_stat([color=green]void[/color]); [b][
-3.21+ ][/b]</p></th>
+<th><p>int ad_stat([color=green]void); [
+3.21+ ]</p></th>
 </tr>
 </thead>
 <tbody>
@@ -34,9 +34,9 @@
 <table>
 <thead>
 <tr>
-<th><p>[color=red]char[/color] ad_trans([color=blue]int[/color]
-ovl_index, [color=blue]int[/color] sect_offset, [color=red]char[/color]
-nb_sectors, [color=blue]int[/color] ad_addr); [b][ 3.21+ ][/b]</p></th>
+<th><p>char ad_trans(int
+ovl_index, int sect_offset, char
+nb_sectors, int ad_addr); [ 3.21+ ]</p></th>
 </tr>
 </thead>
 <tbody>
@@ -56,9 +56,9 @@ nb_sectors, [color=blue]int[/color] ad_addr); [b][ 3.21+ ][/b]</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=red]char[/color] ad_read([color=blue]int[/color] ad_addr,
-[color=red]char[/color] mode, [color=blue]int[/color] buf,
-[color=blue]int[/color] bytes); [b][ 3.21+ ][/b]</p></th>
+<th><p>char ad_read(int ad_addr,
+char mode, int buf,
+int bytes); [ 3.21+ ]</p></th>
 </tr>
 </thead>
 <tbody>
@@ -81,9 +81,9 @@ nb_sectors, [color=blue]int[/color] ad_addr); [b][ 3.21+ ][/b]</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=red]char[/color] ad_write([color=blue]int[/color] ad_addr,
-[color=red]char[/color] mode, [color=blue]int[/color] buf,
-[color=blue]int[/color] bytes); [b][ 3.21+ ][/b]</p></th>
+<th><p>char ad_write(int ad_addr,
+char mode, int buf,
+int bytes); [ 3.21+ ]</p></th>
 </tr>
 </thead>
 <tbody>
@@ -106,9 +106,9 @@ nb_sectors, [color=blue]int[/color] ad_addr); [b][ 3.21+ ][/b]</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=red]char[/color] ad_play([color=blue]int[/color] ad_addr,
-[color=blue]int[/color] bytes, [color=red]char[/color] freq,
-[color=red]char[/color] mode); [b][ 3.21+ ][/b]</p></th>
+<th><p>char ad_play(int ad_addr,
+int bytes, char freq,
+char mode); [ 3.21+ ]</p></th>
 </tr>
 </thead>
 <tbody>
