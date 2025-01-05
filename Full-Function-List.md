@@ -1,29 +1,29 @@
-[Video Functions](video-functions)
+[Video Functions](Video-Functions)
 
-[Palette Functions](palette-functions)
+[Palette Functions](Palette-Functions)
 
-[Font Functions](font-functions)
+[Font Functions](Font-Functions)
 
-[Text Output Functions](text-output-functions)
+[Text Output Functions](Text-Output-Functions)
 
-[String Functions](string-functions)
+[String Functions](String-Functions)
 
-[Tile and Map Functions](tile-and-map-functions)
+[Tile and Map Functions](Tile-and-Map-Functions)
 
-[Pixel Graphics Functions](pixel-graphics-functions)
+[Pixel Graphics Functions](Pixel-Graphics-Functions)
 
-[Sprite Functions](sprite-functions)
+[Sprite Functions](Sprite-Functions)
 
-[Gamepad Functions](gamepad-functions)
+[Gamepad Functions](Gamepad-Functions)
 
-[Mouse Functions](mouse-functions)
+[Mouse Functions](Mouse-Functions)
 
-[Backup RAM Functions](backup-ram-functions)
+[Backup RAM Functions](Backup-RAM-Functions)
 
-[CDROM Functions](cdrom-functions)
+[CDROM Functions](CDROM-Functions)
 
-[ADPCM Functions](adpcm-functions)
+[ADPCM Functions](ADPCM-Functions)
 
-[Arcade Card Functions](arcade-card-functions)
+[Arcade Card Functions](Arcade-Card-Functions)
 
-[Misc Functions](misc-functions)
+[Misc Functions](Misc-Functions)
