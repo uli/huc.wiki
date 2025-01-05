@@ -37,7 +37,7 @@ From Archaic Pixels
  [Pragmas](Pragmas)
 
   
- [HuC Header File](HuC_Header_File)
+ [HuC Header File](HuC-Header-File)
 
 ### Functions
 
