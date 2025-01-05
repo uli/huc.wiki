@@ -17,7 +17,7 @@
 <table>
 <thead>
 <tr>
-<th><p>int ad_stat([color=green]void); [
+<th><p>int ad_stat(void); [
 3.21+ ]</p></th>
 </tr>
 </thead>
