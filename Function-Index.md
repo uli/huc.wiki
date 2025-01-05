@@ -1,286 +1,536 @@
-{{:Styled Table}}
-<css>
-.styled_table_min 
-{
-  width: 700px;
-}
-.styled_table_min td
-{
-  vertical-align: top;
-  padding-top: 25px;
-  padding-left: 25px;
-}
-</css>
-{| class="styled_table_min"
-|-
-! By Section !! By Name
-|-
-| 
-* [[Video Functions]]
-** [[Video Functions#disp_off | disp_off]]
-** [[Video Functions#disp_on | disp_on]]
-** [[Video Functions#cls | cls]]
-** [[Video Functions#vsync | vsync]]
-** [[Video Functions#vreg | vreg]]
-** [[Video Functions#vram_addr | vram_addr]]
-** [[Video Functions#set_screen_size | set_screen_size]]
-** [[Video Functions#load_vram | load_vram]]
-** [[Video Functions#load_bat | load_bat]]
-** [[Video Functions#load_background | load_background]]
-** [[Video Functions#set_xres | set_xres]]
-* [[Palette Functions]]
-** [[Palette Functions#set_color | set_color]]
-** [[Palette Functions#set_color_rgb | set_color_rgb]]
-** [[Palette Functions#get_color | get_color]]
-** [[Palette Functions#load_palette | load_palette]]
-** [[Palette Functions#set_sprpal | set_sprpal]]
-** [[Palette Functions#set_bgpal | set_bgpal]]
-* [[Font Functions]]
-** [[Font Functions#set_font_color | set_font_color]]
-** [[Font Functions#set_font_pal | set_font_pal]]
-** [[Font Functions#set_font_addr | set_font_addr]]
-** [[Font Functions#get_font_pal | get_font_pal]]
-** [[Font Functions#get_font_addr | get_font_addr]]
-** [[Font Functions#load_default_font | load_default_font]]
-** [[Font Functions#load_font | load_font]]
-* [[Text Output Functions]]
-** [[Text Output Functions#put_digit | put_digit]]
-** [[Text Output Functions#put_char | put_char]]
-** [[Text Output Functions#put_raw | put_raw]]
-** [[Text Output Functions#put_number | put_number]]
-** [[Text Output Functions#put_hex | put_hex]]
-** [[Text Output Functions#put_string | put_string]]
-* [[String Functions]]
-** [[String Functions#strcpy / strncpy / memcpy | strcpy / strncpy / memcpy]]
-** [[String Functions#strcat / strncat | strcat / strncat]]
-** [[String Functions#strcmp / strncmp / memcmp | strcmp / strncmp / memcmp]]
-* [[Tile and Map Functions]]
-** [[Tile and Map Functions#set_tile_data | set_tile_data]]
-** [[Tile and Map Functions#load_tile | load_tile]]
-** [[Tile and Map Functions#put_tile | put_tile]]
-** [[Tile and Map Functions#map_put_tile | map_put_tile]]
-** [[Tile and Map Functions#get_tile | get_tile]]
-** [[Tile and Map Functions#map_get_tile | map_get_tile]]
-** [[Tile and Map Functions#set_map_data | set_map_data]]
-** [[Tile and Map Functions#load_map | load_map]]
-** [[Tile and Map Functions#scroll | scroll]]
-** [[Tile and Map Functions#scroll_disable | scroll_disable]]
-* [[Pixel Graphics Functions]]
-** [[Pixel Graphics Functions#gfx_setbgpal | gfx_setbgpal]]
-** [[Pixel Graphics Functions#gfx_init | gfx_init]]
-** [[Pixel Graphics Functions#gfx_clear | gfx_clear]]
-** [[Pixel Graphics Functions#gfx_plot | gfx_plot]]
-** [[Pixel Graphics Functions#gfx_point | gfx_point]]
-** [[Pixel Graphics Functions#gfx_line | gfx_line]]
-* [[Sprite Functions]]
-** [[Sprite Functions#load_sprites | load_sprites]]
-** [[Sprite Functions#init_satb | init_satb]]
-** [[Sprite Functions#reset_satb | reset_satb]]
-** [[Sprite Functions#satb_update | satb_update]]
-** [[Sprite Functions#spr_set | spr_set]]
-** [[Sprite Functions#spr_x | spr_x]]
-** [[Sprite Functions#spr_y | spr_y]]
-** [[Sprite Functions#spr_pattern | spr_pattern]]
-** [[Sprite Functions#spr_ctrl | spr_ctrl]]
-** [[Sprite Functions#spr_pal | spr_pal]]
-** [[Sprite Functions#spr_pri | spr_pri]]
-** [[Sprite Functions#spr_get_x | spr_get_x]]
-** [[Sprite Functions#spr_get_y | spr_get_y]]
-** [[Sprite Functions#spr_get_pal | spr_get_pal]]
-** [[Sprite Functions#spr_get_pattern | spr_get_pattern]]
-** [[Sprite Functions#spr_hide | spr_hide]]
-** [[Sprite Functions#spr_show | spr_show]]
-* [[Gamepad Functions]]
-** [[Gamepad Functions#joy | joy]]
-** [[Gamepad Functions#joytrg | joytrg]]
-** [[Gamepad Functions#set_joy_callback | set_joy_callback]]
-** [[Gamepad Functions#get_joy_events | get_joy_events]]
-** [[Gamepad Functions#clear_joy_events | clear_joy_events]]
-* [[Mouse Functions]]
-** [[Mouse Functions#mouse_exists | mouse_exists]]
-** [[Mouse Functions#mouse_enable | mouse_enable]]
-** [[Mouse Functions#mouse_disable | mouse_disable]]
-** [[Mouse Functions#mouse_x | mouse_x]]
-** [[Mouse Functions#mouse_y | mouse_y]]
-* [[Backup RAM Functions]]
-** [[Backup RAM Functions#bm_check | bm_check]]
-** [[Backup RAM Functions#bm_free | bm_free]]
-** [[Backup RAM Functions#bm_size | bm_size]]
-** [[Backup RAM Functions#bm_rawread | bm_rawread]]
-** [[Backup RAM Functions#bm_rawwrite | bm_rawwrite]]
-** [[Backup RAM Functions#bm_format | bm_format]]
-** [[Backup RAM Functions#bm_exist | bm_exist]]
-** [[Backup RAM Functions#bm_sizeof | bm_sizeof]]
-** [[Backup RAM Functions#bm_getptr | bm_getptr]]
-** [[Backup RAM Functions#bm_delete | bm_delete]]
-** [[Backup RAM Functions#bm_write | bm_write]]
-** [[Backup RAM Functions#bm_read | bm_read]]
-** [[Backup RAM Functions#bm_create | bm_create]]
-** [[Backup RAM Functions#bm_errno | bm_errno]]
-** [[Backup RAM Functions#bm_open | bm_open]]
-** [[Backup RAM Functions#bm_enable | bm_enable]]
-** [[Backup RAM Functions#bm_disable | bm_disable]]
-** [[Backup RAM Functions#bm_checksum | bm_checksum]]
-** [[Backup RAM Functions#bm_setup_ptr | bm_setup_ptr]]
-* [[CDROM Functions]]
-** [[CDROM Functions#cd_reset | cd_reset]]
-** [[CDROM Functions#cd_pause | cd_pause]]
-** [[CDROM Functions#cd_unpause | cd_unpause]]
-** [[CDROM Functions#cd_status | cd_status]]
-** [[CDROM Functions#cd_playtrk | cd_playtrk]]
-** [[CDROM Functions#cd_playmsf | cd_playmsf]]
-** [[CDROM Functions#cd_getver | cd_getver]]
-** [[CDROM Functions#cd_numtrk | cd_numtrk]]
-** [[CDROM Functions#cd_trktype | cd_trktype]]
-** [[CDROM Functions#cd_trkinfo | cd_trkinfo]]
-** [[CDROM Functions#cd_loaddata | cd_loaddata]]
-** [[CDROM Functions#cd_loadvram | cd_loadvram]]
-** [[CDROM Functions#cd_execoverlay | cd_execoverlay]]
-* [[ADPCM Functions]]
-** [[ADPCM Functions#ad_reset | ad_reset]]
-** [[ADPCM Functions#ad_stop | ad_stop]]
-** [[ADPCM Functions#ad_stat | ad_stat]]
-** [[ADPCM Functions#ad_trans | ad_trans]]
-** [[ADPCM Functions#ad_read | ad_read]]
-** [[ADPCM Functions#ad_write | ad_write]]
-** [[ADPCM Functions#ad_play | ad_play]]
-* [[Arcade Card Functions]]
-** [[Arcade Card Functions#ac_exists | ac_exists]]
-* [[Misc Functions]]
-** [[Misc Functions#clock_reset | clock_reset]]
-** [[Misc Functions#clock_hh / clock_mm / clock_ss / clock_tt | clock_hh / clock_mm / clock_ss / clock_tt]]
-** [[Misc Functions#poke / pokew | poke / pokew]]
-** [[Misc Functions#peek / peekw / farpeekb / farpeekw | peek / peekw / farpeekb / farpeekw]]
-** [[Misc Functions#farmemget | farmemget]]
-** [[Misc Functions#rand | rand]]
-** [[Misc Functions#srand / srand32 | srand / srand32]]
-** [[Misc Functions#random | random]]
-| 
-* [[Arcade Card Functions#ac_exists | ac_exists]]
-* [[ADPCM Functions#ad_play | ad_play]]
-* [[ADPCM Functions#ad_read | ad_read]]
-* [[ADPCM Functions#ad_reset | ad_reset]]
-* [[ADPCM Functions#ad_stat | ad_stat]]
-* [[ADPCM Functions#ad_stop | ad_stop]]
-* [[ADPCM Functions#ad_trans | ad_trans]]
-* [[ADPCM Functions#ad_write | ad_write]]
-* [[Backup RAM Functions#bm_check | bm_check]]
-* [[Backup RAM Functions#bm_checksum | bm_checksum]]
-* [[Backup RAM Functions#bm_create | bm_create]]
-* [[Backup RAM Functions#bm_delete | bm_delete]]
-* [[Backup RAM Functions#bm_disable | bm_disable]]
-* [[Backup RAM Functions#bm_enable | bm_enable]]
-* [[Backup RAM Functions#bm_errno | bm_errno]]
-* [[Backup RAM Functions#bm_exist | bm_exist]]
-* [[Backup RAM Functions#bm_format | bm_format]]
-* [[Backup RAM Functions#bm_free | bm_free]]
-* [[Backup RAM Functions#bm_getptr | bm_getptr]]
-* [[Backup RAM Functions#bm_open | bm_open]]
-* [[Backup RAM Functions#bm_rawread | bm_rawread]]
-* [[Backup RAM Functions#bm_rawwrite | bm_rawwrite]]
-* [[Backup RAM Functions#bm_read | bm_read]]
-* [[Backup RAM Functions#bm_setup_ptr | bm_setup_ptr]]
-* [[Backup RAM Functions#bm_size | bm_size]]
-* [[Backup RAM Functions#bm_sizeof | bm_sizeof]]
-* [[Backup RAM Functions#bm_write | bm_write]]
-* [[CDROM Functions#cd_execoverlay | cd_execoverlay]]
-* [[CDROM Functions#cd_getver | cd_getver]]
-* [[CDROM Functions#cd_loaddata | cd_loaddata]]
-* [[CDROM Functions#cd_loadvram | cd_loadvram]]
-* [[CDROM Functions#cd_numtrk | cd_numtrk]]
-* [[CDROM Functions#cd_pause | cd_pause]]
-* [[CDROM Functions#cd_playmsf | cd_playmsf]]
-* [[CDROM Functions#cd_playtrk | cd_playtrk]]
-* [[CDROM Functions#cd_reset | cd_reset]]
-* [[CDROM Functions#cd_status | cd_status]]
-* [[CDROM Functions#cd_trkinfo | cd_trkinfo]]
-* [[CDROM Functions#cd_trktype | cd_trktype]]
-* [[CDROM Functions#cd_unpause | cd_unpause]]
-* [[Gamepad Functions#clear_joy_events | clear_joy_events]]
-* [[Misc Functions#clock_hh / clock_mm / clock_ss / clock_tt | clock_hh / clock_mm / clock_ss / clock_tt]]
-* [[Misc Functions#clock_reset | clock_reset]]
-* [[Video Functions#cls | cls]]
-* [[Video Functions#disp_off | disp_off]]
-* [[Video Functions#disp_on | disp_on]]
-* [[Misc Functions#farmemget | farmemget]]
-* [[Misc Functions#peek / peekw / farpeekb / farpeekw | farpeekb / farpeekw]]
-* [[Palette Functions#get_color | get_color]]
-* [[Font Functions#get_font_addr | get_font_addr]]
-* [[Font Functions#get_font_pal | get_font_pal]]
-* [[Gamepad Functions#get_joy_events | get_joy_events]]
-* [[Tile and Map Functions#get_tile | get_tile]]
-* [[Pixel Graphics Functions#gfx_clear | gfx_clear]]
-* [[Pixel Graphics Functions#gfx_init | gfx_init]]
-* [[Pixel Graphics Functions#gfx_line | gfx_line]]
-* [[Pixel Graphics Functions#gfx_plot | gfx_plot]]
-* [[Pixel Graphics Functions#gfx_point | gfx_point]]
-* [[Pixel Graphics Functions#gfx_setbgpal | gfx_setbgpal]]
-* [[Sprite Functions#init_satb | init_satb]]
-* [[Gamepad Functions#joy | joy]]
-* [[Gamepad Functions#joytrg | joytrg]]
-* [[Video Functions#load_background | load_background]]
-* [[Video Functions#load_bat | load_bat]]
-* [[Font Functions#load_default_font | load_default_font]]
-* [[Font Functions#load_font | load_font]]
-* [[Tile and Map Functions#load_map | load_map]]
-* [[Palette Functions#load_palette | load_palette]]
-* [[Sprite Functions#load_sprites | load_sprites]]
-* [[Tile and Map Functions#load_tile | load_tile]]
-* [[Video Functions#load_vram | load_vram]]
-* [[Tile and Map Functions#map_get_tile | map_get_tile]]
-* [[Tile and Map Functions#map_put_tile | map_put_tile]]
-* [[String Functions#strcmp / strncmp / memcmp | memcmp]]
-* [[String Functions#strcpy / strncpy / memcpy | memcpy]]
-* [[Mouse Functions#mouse_disable | mouse_disable]]
-* [[Mouse Functions#mouse_enable | mouse_enable]]
-* [[Mouse Functions#mouse_exists | mouse_exists]]
-* [[Mouse Functions#mouse_x | mouse_x]]
-* [[Mouse Functions#mouse_y | mouse_y]]
-* [[Misc Functions#peek / peekw / farpeekb / farpeekw | peek / peekw]]
-* [[Misc Functions#poke / pokew | poke / pokew]]
-* [[Text Output Functions#put_char | put_char]]
-* [[Text Output Functions#put_digit | put_digit]]
-* [[Text Output Functions#put_hex | put_hex]]
-* [[Text Output Functions#put_number | put_number]]
-* [[Text Output Functions#put_raw | put_raw]]
-* [[Text Output Functions#put_string | put_string]]
-* [[Tile and Map Functions#put_tile | put_tile]]
-* [[Misc Functions#rand | rand]]
-* [[Misc Functions#random | random]]
-* [[Sprite Functions#reset_satb | reset_satb]]
-* [[Sprite Functions#satb_update | satb_update]]
-* [[Tile and Map Functions#scroll_disable | scroll_disable]]
-* [[Tile and Map Functions#scroll | scroll]]
-* [[Palette Functions#set_bgpal | set_bgpal]]
-* [[Palette Functions#set_color | set_color]]
-* [[Palette Functions#set_color_rgb | set_color_rgb]]
-* [[Font Functions#set_font_addr | set_font_addr]]
-* [[Font Functions#set_font_color | set_font_color]]
-* [[Font Functions#set_font_pal | set_font_pal]]
-* [[Gamepad Functions#set_joy_callback | set_joy_callback]]
-* [[Tile and Map Functions#set_map_data | set_map_data]]
-* [[Video Functions#set_screen_size | set_screen_size]]
-* [[Palette Functions#set_sprpal | set_sprpal]]
-* [[Tile and Map Functions#set_tile_data | set_tile_data]]
-* [[Video Functions#set_xres | set_xres]]
-* [[Sprite Functions#spr_ctrl | spr_ctrl]]
-* [[Sprite Functions#spr_get_pal | spr_get_pal]]
-* [[Sprite Functions#spr_get_pattern | spr_get_pattern]]
-* [[Sprite Functions#spr_get_x | spr_get_x]]
-* [[Sprite Functions#spr_get_y | spr_get_y]]
-* [[Sprite Functions#spr_hide | spr_hide]]
-* [[Sprite Functions#spr_pal | spr_pal]]
-* [[Sprite Functions#spr_pattern | spr_pattern]]
-* [[Sprite Functions#spr_pri | spr_pri]]
-* [[Sprite Functions#spr_set | spr_set]]
-* [[Sprite Functions#spr_show | spr_show]]
-* [[Sprite Functions#spr_x | spr_x]]
-* [[Sprite Functions#spr_y | spr_y]]
-* [[Misc Functions#srand / srand32 | srand / srand32]]
-* [[String Functions#strcat / strncat | strcat / strncat]]
-* [[String Functions#strcmp / strncmp / memcmp | strcmp / strncmp]]
-* [[String Functions#strcpy / strncpy / memcpy | strcpy / strncpy]]
-* [[Video Functions#vram_addr | vram_addr]]
-* [[Video Functions#vreg | vreg]]
-* [[Video Functions#vsync | vsync]]
-|}
+<table>
+<thead>
+<tr>
+<th><p>By Section</p></th>
+<th><p>By Name</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><ul>
+<li><a href="/Video_Functions" title="wikilink">Video Functions</a>
+<ul>
+<li><a href="/Video_Functions#disp_off" title="wikilink">
+disp_off</a></li>
+<li><a href="/Video_Functions#disp_on" title="wikilink"> disp_on</a></li>
+<li><a href="/Video_Functions#cls" title="wikilink"> cls</a></li>
+<li><a href="/Video_Functions#vsync" title="wikilink"> vsync</a></li>
+<li><a href="/Video_Functions#vreg" title="wikilink"> vreg</a></li>
+<li><a href="/Video_Functions#vram_addr" title="wikilink">
+vram_addr</a></li>
+<li><a href="/Video_Functions#set_screen_size" title="wikilink">
+set_screen_size</a></li>
+<li><a href="/Video_Functions#load_vram" title="wikilink">
+load_vram</a></li>
+<li><a href="/Video_Functions#load_bat" title="wikilink">
+load_bat</a></li>
+<li><a href="/Video_Functions#load_background" title="wikilink">
+load_background</a></li>
+<li><a href="/Video_Functions#set_xres" title="wikilink">
+set_xres</a></li>
+</ul></li>
+<li><a href="/Palette_Functions" title="wikilink">Palette Functions</a>
+<ul>
+<li><a href="/Palette_Functions#set_color" title="wikilink">
+set_color</a></li>
+<li><a href="/Palette_Functions#set_color_rgb" title="wikilink">
+set_color_rgb</a></li>
+<li><a href="/Palette_Functions#get_color" title="wikilink">
+get_color</a></li>
+<li><a href="/Palette_Functions#load_palette" title="wikilink">
+load_palette</a></li>
+<li><a href="/Palette_Functions#set_sprpal" title="wikilink">
+set_sprpal</a></li>
+<li><a href="/Palette_Functions#set_bgpal" title="wikilink">
+set_bgpal</a></li>
+</ul></li>
+<li><a href="/Font_Functions" title="wikilink">Font Functions</a>
+<ul>
+<li><a href="/Font_Functions#set_font_color" title="wikilink">
+set_font_color</a></li>
+<li><a href="/Font_Functions#set_font_pal" title="wikilink">
+set_font_pal</a></li>
+<li><a href="/Font_Functions#set_font_addr" title="wikilink">
+set_font_addr</a></li>
+<li><a href="/Font_Functions#get_font_pal" title="wikilink">
+get_font_pal</a></li>
+<li><a href="/Font_Functions#get_font_addr" title="wikilink">
+get_font_addr</a></li>
+<li><a href="/Font_Functions#load_default_font" title="wikilink">
+load_default_font</a></li>
+<li><a href="/Font_Functions#load_font" title="wikilink">
+load_font</a></li>
+</ul></li>
+<li><a href="/Text_Output_Functions" title="wikilink">Text Output
+Functions</a>
+<ul>
+<li><a href="/Text_Output_Functions#put_digit" title="wikilink">
+put_digit</a></li>
+<li><a href="/Text_Output_Functions#put_char" title="wikilink">
+put_char</a></li>
+<li><a href="/Text_Output_Functions#put_raw" title="wikilink">
+put_raw</a></li>
+<li><a href="/Text_Output_Functions#put_number" title="wikilink">
+put_number</a></li>
+<li><a href="/Text_Output_Functions#put_hex" title="wikilink">
+put_hex</a></li>
+<li><a href="/Text_Output_Functions#put_string" title="wikilink">
+put_string</a></li>
+</ul></li>
+<li><a href="/String_Functions" title="wikilink">String Functions</a>
+<ul>
+<li><a href="/String_Functions#strcpy_/_strncpy_/_memcpy"
+title="wikilink"> strcpy / strncpy / memcpy</a></li>
+<li><a href="/String_Functions#strcat_/_strncat" title="wikilink"> strcat
+/ strncat</a></li>
+<li><a href="/String_Functions#strcmp_/_strncmp_/_memcmp"
+title="wikilink"> strcmp / strncmp / memcmp</a></li>
+</ul></li>
+<li><a href="/Tile_and_Map_Functions" title="wikilink">Tile and Map
+Functions</a>
+<ul>
+<li><a href="/Tile_and_Map_Functions#set_tile_data" title="wikilink">
+set_tile_data</a></li>
+<li><a href="/Tile_and_Map_Functions#load_tile" title="wikilink">
+load_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#put_tile" title="wikilink">
+put_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#map_put_tile" title="wikilink">
+map_put_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#get_tile" title="wikilink">
+get_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#map_get_tile" title="wikilink">
+map_get_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#set_map_data" title="wikilink">
+set_map_data</a></li>
+<li><a href="/Tile_and_Map_Functions#load_map" title="wikilink">
+load_map</a></li>
+<li><a href="/Tile_and_Map_Functions#scroll" title="wikilink">
+scroll</a></li>
+<li><a href="/Tile_and_Map_Functions#scroll_disable" title="wikilink">
+scroll_disable</a></li>
+</ul></li>
+<li><a href="/Pixel_Graphics_Functions" title="wikilink">Pixel Graphics
+Functions</a>
+<ul>
+<li><a href="/Pixel_Graphics_Functions#gfx_setbgpal" title="wikilink">
+gfx_setbgpal</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_init" title="wikilink">
+gfx_init</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_clear" title="wikilink">
+gfx_clear</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_plot" title="wikilink">
+gfx_plot</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_point" title="wikilink">
+gfx_point</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_line" title="wikilink">
+gfx_line</a></li>
+</ul></li>
+<li><a href="/Sprite_Functions" title="wikilink">Sprite Functions</a>
+<ul>
+<li><a href="/Sprite_Functions#load_sprites" title="wikilink">
+load_sprites</a></li>
+<li><a href="/Sprite_Functions#init_satb" title="wikilink">
+init_satb</a></li>
+<li><a href="/Sprite_Functions#reset_satb" title="wikilink">
+reset_satb</a></li>
+<li><a href="/Sprite_Functions#satb_update" title="wikilink">
+satb_update</a></li>
+<li><a href="/Sprite_Functions#spr_set" title="wikilink">
+spr_set</a></li>
+<li><a href="/Sprite_Functions#spr_x" title="wikilink"> spr_x</a></li>
+<li><a href="/Sprite_Functions#spr_y" title="wikilink"> spr_y</a></li>
+<li><a href="/Sprite_Functions#spr_pattern" title="wikilink">
+spr_pattern</a></li>
+<li><a href="/Sprite_Functions#spr_ctrl" title="wikilink">
+spr_ctrl</a></li>
+<li><a href="/Sprite_Functions#spr_pal" title="wikilink">
+spr_pal</a></li>
+<li><a href="/Sprite_Functions#spr_pri" title="wikilink">
+spr_pri</a></li>
+<li><a href="/Sprite_Functions#spr_get_x" title="wikilink">
+spr_get_x</a></li>
+<li><a href="/Sprite_Functions#spr_get_y" title="wikilink">
+spr_get_y</a></li>
+<li><a href="/Sprite_Functions#spr_get_pal" title="wikilink">
+spr_get_pal</a></li>
+<li><a href="/Sprite_Functions#spr_get_pattern" title="wikilink">
+spr_get_pattern</a></li>
+<li><a href="/Sprite_Functions#spr_hide" title="wikilink">
+spr_hide</a></li>
+<li><a href="/Sprite_Functions#spr_show" title="wikilink">
+spr_show</a></li>
+</ul></li>
+<li><a href="/Gamepad_Functions" title="wikilink">Gamepad Functions</a>
+<ul>
+<li><a href="/Gamepad_Functions#joy" title="wikilink"> joy</a></li>
+<li><a href="/Gamepad_Functions#joytrg" title="wikilink"> joytrg</a></li>
+<li><a href="/Gamepad_Functions#set_joy_callback" title="wikilink">
+set_joy_callback</a></li>
+<li><a href="/Gamepad_Functions#get_joy_events" title="wikilink">
+get_joy_events</a></li>
+<li><a href="/Gamepad_Functions#clear_joy_events" title="wikilink">
+clear_joy_events</a></li>
+</ul></li>
+<li><a href="/Mouse_Functions" title="wikilink">Mouse Functions</a>
+<ul>
+<li><a href="/Mouse_Functions#mouse_exists" title="wikilink">
+mouse_exists</a></li>
+<li><a href="/Mouse_Functions#mouse_enable" title="wikilink">
+mouse_enable</a></li>
+<li><a href="/Mouse_Functions#mouse_disable" title="wikilink">
+mouse_disable</a></li>
+<li><a href="/Mouse_Functions#mouse_x" title="wikilink"> mouse_x</a></li>
+<li><a href="/Mouse_Functions#mouse_y" title="wikilink"> mouse_y</a></li>
+</ul></li>
+<li><a href="/Backup_RAM_Functions" title="wikilink">Backup RAM
+Functions</a>
+<ul>
+<li><a href="/Backup_RAM_Functions#bm_check" title="wikilink">
+bm_check</a></li>
+<li><a href="/Backup_RAM_Functions#bm_free" title="wikilink">
+bm_free</a></li>
+<li><a href="/Backup_RAM_Functions#bm_size" title="wikilink">
+bm_size</a></li>
+<li><a href="/Backup_RAM_Functions#bm_rawread" title="wikilink">
+bm_rawread</a></li>
+<li><a href="/Backup_RAM_Functions#bm_rawwrite" title="wikilink">
+bm_rawwrite</a></li>
+<li><a href="/Backup_RAM_Functions#bm_format" title="wikilink">
+bm_format</a></li>
+<li><a href="/Backup_RAM_Functions#bm_exist" title="wikilink">
+bm_exist</a></li>
+<li><a href="/Backup_RAM_Functions#bm_sizeof" title="wikilink">
+bm_sizeof</a></li>
+<li><a href="/Backup_RAM_Functions#bm_getptr" title="wikilink">
+bm_getptr</a></li>
+<li><a href="/Backup_RAM_Functions#bm_delete" title="wikilink">
+bm_delete</a></li>
+<li><a href="/Backup_RAM_Functions#bm_write" title="wikilink">
+bm_write</a></li>
+<li><a href="/Backup_RAM_Functions#bm_read" title="wikilink">
+bm_read</a></li>
+<li><a href="/Backup_RAM_Functions#bm_create" title="wikilink">
+bm_create</a></li>
+<li><a href="/Backup_RAM_Functions#bm_errno" title="wikilink">
+bm_errno</a></li>
+<li><a href="/Backup_RAM_Functions#bm_open" title="wikilink">
+bm_open</a></li>
+<li><a href="/Backup_RAM_Functions#bm_enable" title="wikilink">
+bm_enable</a></li>
+<li><a href="/Backup_RAM_Functions#bm_disable" title="wikilink">
+bm_disable</a></li>
+<li><a href="/Backup_RAM_Functions#bm_checksum" title="wikilink">
+bm_checksum</a></li>
+<li><a href="/Backup_RAM_Functions#bm_setup_ptr" title="wikilink">
+bm_setup_ptr</a></li>
+</ul></li>
+<li><a href="/CDROM_Functions" title="wikilink">CDROM Functions</a>
+<ul>
+<li><a href="/CDROM_Functions#cd_reset" title="wikilink">
+cd_reset</a></li>
+<li><a href="/CDROM_Functions#cd_pause" title="wikilink">
+cd_pause</a></li>
+<li><a href="/CDROM_Functions#cd_unpause" title="wikilink">
+cd_unpause</a></li>
+<li><a href="/CDROM_Functions#cd_status" title="wikilink">
+cd_status</a></li>
+<li><a href="/CDROM_Functions#cd_playtrk" title="wikilink">
+cd_playtrk</a></li>
+<li><a href="/CDROM_Functions#cd_playmsf" title="wikilink">
+cd_playmsf</a></li>
+<li><a href="/CDROM_Functions#cd_getver" title="wikilink">
+cd_getver</a></li>
+<li><a href="/CDROM_Functions#cd_numtrk" title="wikilink">
+cd_numtrk</a></li>
+<li><a href="/CDROM_Functions#cd_trktype" title="wikilink">
+cd_trktype</a></li>
+<li><a href="/CDROM_Functions#cd_trkinfo" title="wikilink">
+cd_trkinfo</a></li>
+<li><a href="/CDROM_Functions#cd_loaddata" title="wikilink">
+cd_loaddata</a></li>
+<li><a href="/CDROM_Functions#cd_loadvram" title="wikilink">
+cd_loadvram</a></li>
+<li><a href="/CDROM_Functions#cd_execoverlay" title="wikilink">
+cd_execoverlay</a></li>
+</ul></li>
+<li><a href="/ADPCM_Functions" title="wikilink">ADPCM Functions</a>
+<ul>
+<li><a href="/ADPCM_Functions#ad_reset" title="wikilink">
+ad_reset</a></li>
+<li><a href="/ADPCM_Functions#ad_stop" title="wikilink"> ad_stop</a></li>
+<li><a href="/ADPCM_Functions#ad_stat" title="wikilink"> ad_stat</a></li>
+<li><a href="/ADPCM_Functions#ad_trans" title="wikilink">
+ad_trans</a></li>
+<li><a href="/ADPCM_Functions#ad_read" title="wikilink"> ad_read</a></li>
+<li><a href="/ADPCM_Functions#ad_write" title="wikilink">
+ad_write</a></li>
+<li><a href="/ADPCM_Functions#ad_play" title="wikilink"> ad_play</a></li>
+</ul></li>
+<li><a href="/Arcade_Card_Functions" title="wikilink">Arcade Card
+Functions</a>
+<ul>
+<li><a href="/Arcade_Card_Functions#ac_exists" title="wikilink">
+ac_exists</a></li>
+</ul></li>
+<li><a href="/Misc_Functions" title="wikilink">Misc Functions</a>
+<ul>
+<li><a href="/Misc_Functions#clock_reset" title="wikilink">
+clock_reset</a></li>
+<li><a href="/Misc_Functions#clock_hh_/_clock_mm_/_clock_ss_/_clock_tt"
+title="wikilink"> clock_hh / clock_mm / clock_ss / clock_tt</a></li>
+<li><a href="/Misc_Functions#poke_/_pokew" title="wikilink"> poke /
+pokew</a></li>
+<li><a href="/Misc_Functions#peek_/_peekw_/_farpeekb_/_farpeekw"
+title="wikilink"> peek / peekw / farpeekb / farpeekw</a></li>
+<li><a href="/Misc_Functions#farmemget" title="wikilink">
+farmemget</a></li>
+<li><a href="/Misc_Functions#rand" title="wikilink"> rand</a></li>
+<li><a href="/Misc_Functions#srand_/_srand32" title="wikilink"> srand /
+srand32</a></li>
+<li><a href="/Misc_Functions#random" title="wikilink"> random</a></li>
+</ul></li>
+</ul></td>
+<td><ul>
+<li><a href="/Arcade_Card_Functions#ac_exists" title="wikilink">
+ac_exists</a></li>
+<li><a href="/ADPCM_Functions#ad_play" title="wikilink"> ad_play</a></li>
+<li><a href="/ADPCM_Functions#ad_read" title="wikilink"> ad_read</a></li>
+<li><a href="/ADPCM_Functions#ad_reset" title="wikilink">
+ad_reset</a></li>
+<li><a href="/ADPCM_Functions#ad_stat" title="wikilink"> ad_stat</a></li>
+<li><a href="/ADPCM_Functions#ad_stop" title="wikilink"> ad_stop</a></li>
+<li><a href="/ADPCM_Functions#ad_trans" title="wikilink">
+ad_trans</a></li>
+<li><a href="/ADPCM_Functions#ad_write" title="wikilink">
+ad_write</a></li>
+<li><a href="/Backup_RAM_Functions#bm_check" title="wikilink">
+bm_check</a></li>
+<li><a href="/Backup_RAM_Functions#bm_checksum" title="wikilink">
+bm_checksum</a></li>
+<li><a href="/Backup_RAM_Functions#bm_create" title="wikilink">
+bm_create</a></li>
+<li><a href="/Backup_RAM_Functions#bm_delete" title="wikilink">
+bm_delete</a></li>
+<li><a href="/Backup_RAM_Functions#bm_disable" title="wikilink">
+bm_disable</a></li>
+<li><a href="/Backup_RAM_Functions#bm_enable" title="wikilink">
+bm_enable</a></li>
+<li><a href="/Backup_RAM_Functions#bm_errno" title="wikilink">
+bm_errno</a></li>
+<li><a href="/Backup_RAM_Functions#bm_exist" title="wikilink">
+bm_exist</a></li>
+<li><a href="/Backup_RAM_Functions#bm_format" title="wikilink">
+bm_format</a></li>
+<li><a href="/Backup_RAM_Functions#bm_free" title="wikilink">
+bm_free</a></li>
+<li><a href="/Backup_RAM_Functions#bm_getptr" title="wikilink">
+bm_getptr</a></li>
+<li><a href="/Backup_RAM_Functions#bm_open" title="wikilink">
+bm_open</a></li>
+<li><a href="/Backup_RAM_Functions#bm_rawread" title="wikilink">
+bm_rawread</a></li>
+<li><a href="/Backup_RAM_Functions#bm_rawwrite" title="wikilink">
+bm_rawwrite</a></li>
+<li><a href="/Backup_RAM_Functions#bm_read" title="wikilink">
+bm_read</a></li>
+<li><a href="/Backup_RAM_Functions#bm_setup_ptr" title="wikilink">
+bm_setup_ptr</a></li>
+<li><a href="/Backup_RAM_Functions#bm_size" title="wikilink">
+bm_size</a></li>
+<li><a href="/Backup_RAM_Functions#bm_sizeof" title="wikilink">
+bm_sizeof</a></li>
+<li><a href="/Backup_RAM_Functions#bm_write" title="wikilink">
+bm_write</a></li>
+<li><a href="/CDROM_Functions#cd_execoverlay" title="wikilink">
+cd_execoverlay</a></li>
+<li><a href="/CDROM_Functions#cd_getver" title="wikilink">
+cd_getver</a></li>
+<li><a href="/CDROM_Functions#cd_loaddata" title="wikilink">
+cd_loaddata</a></li>
+<li><a href="/CDROM_Functions#cd_loadvram" title="wikilink">
+cd_loadvram</a></li>
+<li><a href="/CDROM_Functions#cd_numtrk" title="wikilink">
+cd_numtrk</a></li>
+<li><a href="/CDROM_Functions#cd_pause" title="wikilink">
+cd_pause</a></li>
+<li><a href="/CDROM_Functions#cd_playmsf" title="wikilink">
+cd_playmsf</a></li>
+<li><a href="/CDROM_Functions#cd_playtrk" title="wikilink">
+cd_playtrk</a></li>
+<li><a href="/CDROM_Functions#cd_reset" title="wikilink">
+cd_reset</a></li>
+<li><a href="/CDROM_Functions#cd_status" title="wikilink">
+cd_status</a></li>
+<li><a href="/CDROM_Functions#cd_trkinfo" title="wikilink">
+cd_trkinfo</a></li>
+<li><a href="/CDROM_Functions#cd_trktype" title="wikilink">
+cd_trktype</a></li>
+<li><a href="/CDROM_Functions#cd_unpause" title="wikilink">
+cd_unpause</a></li>
+<li><a href="/Gamepad_Functions#clear_joy_events" title="wikilink">
+clear_joy_events</a></li>
+<li><a href="/Misc_Functions#clock_hh_/_clock_mm_/_clock_ss_/_clock_tt"
+title="wikilink"> clock_hh / clock_mm / clock_ss / clock_tt</a></li>
+<li><a href="/Misc_Functions#clock_reset" title="wikilink">
+clock_reset</a></li>
+<li><a href="/Video_Functions#cls" title="wikilink"> cls</a></li>
+<li><a href="/Video_Functions#disp_off" title="wikilink">
+disp_off</a></li>
+<li><a href="/Video_Functions#disp_on" title="wikilink"> disp_on</a></li>
+<li><a href="/Misc_Functions#farmemget" title="wikilink">
+farmemget</a></li>
+<li><a href="/Misc_Functions#peek_/_peekw_/_farpeekb_/_farpeekw"
+title="wikilink"> farpeekb / farpeekw</a></li>
+<li><a href="/Palette_Functions#get_color" title="wikilink">
+get_color</a></li>
+<li><a href="/Font_Functions#get_font_addr" title="wikilink">
+get_font_addr</a></li>
+<li><a href="/Font_Functions#get_font_pal" title="wikilink">
+get_font_pal</a></li>
+<li><a href="/Gamepad_Functions#get_joy_events" title="wikilink">
+get_joy_events</a></li>
+<li><a href="/Tile_and_Map_Functions#get_tile" title="wikilink">
+get_tile</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_clear" title="wikilink">
+gfx_clear</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_init" title="wikilink">
+gfx_init</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_line" title="wikilink">
+gfx_line</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_plot" title="wikilink">
+gfx_plot</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_point" title="wikilink">
+gfx_point</a></li>
+<li><a href="/Pixel_Graphics_Functions#gfx_setbgpal" title="wikilink">
+gfx_setbgpal</a></li>
+<li><a href="/Sprite_Functions#init_satb" title="wikilink">
+init_satb</a></li>
+<li><a href="/Gamepad_Functions#joy" title="wikilink"> joy</a></li>
+<li><a href="/Gamepad_Functions#joytrg" title="wikilink"> joytrg</a></li>
+<li><a href="/Video_Functions#load_background" title="wikilink">
+load_background</a></li>
+<li><a href="/Video_Functions#load_bat" title="wikilink">
+load_bat</a></li>
+<li><a href="/Font_Functions#load_default_font" title="wikilink">
+load_default_font</a></li>
+<li><a href="/Font_Functions#load_font" title="wikilink">
+load_font</a></li>
+<li><a href="/Tile_and_Map_Functions#load_map" title="wikilink">
+load_map</a></li>
+<li><a href="/Palette_Functions#load_palette" title="wikilink">
+load_palette</a></li>
+<li><a href="/Sprite_Functions#load_sprites" title="wikilink">
+load_sprites</a></li>
+<li><a href="/Tile_and_Map_Functions#load_tile" title="wikilink">
+load_tile</a></li>
+<li><a href="/Video_Functions#load_vram" title="wikilink">
+load_vram</a></li>
+<li><a href="/Tile_and_Map_Functions#map_get_tile" title="wikilink">
+map_get_tile</a></li>
+<li><a href="/Tile_and_Map_Functions#map_put_tile" title="wikilink">
+map_put_tile</a></li>
+<li><a href="/String_Functions#strcmp_/_strncmp_/_memcmp"
+title="wikilink"> memcmp</a></li>
+<li><a href="/String_Functions#strcpy_/_strncpy_/_memcpy"
+title="wikilink"> memcpy</a></li>
+<li><a href="/Mouse_Functions#mouse_disable" title="wikilink">
+mouse_disable</a></li>
+<li><a href="/Mouse_Functions#mouse_enable" title="wikilink">
+mouse_enable</a></li>
+<li><a href="/Mouse_Functions#mouse_exists" title="wikilink">
+mouse_exists</a></li>
+<li><a href="/Mouse_Functions#mouse_x" title="wikilink"> mouse_x</a></li>
+<li><a href="/Mouse_Functions#mouse_y" title="wikilink"> mouse_y</a></li>
+<li><a href="/Misc_Functions#peek_/_peekw_/_farpeekb_/_farpeekw"
+title="wikilink"> peek / peekw</a></li>
+<li><a href="/Misc_Functions#poke_/_pokew" title="wikilink"> poke /
+pokew</a></li>
+<li><a href="/Text_Output_Functions#put_char" title="wikilink">
+put_char</a></li>
+<li><a href="/Text_Output_Functions#put_digit" title="wikilink">
+put_digit</a></li>
+<li><a href="/Text_Output_Functions#put_hex" title="wikilink">
+put_hex</a></li>
+<li><a href="/Text_Output_Functions#put_number" title="wikilink">
+put_number</a></li>
+<li><a href="/Text_Output_Functions#put_raw" title="wikilink">
+put_raw</a></li>
+<li><a href="/Text_Output_Functions#put_string" title="wikilink">
+put_string</a></li>
+<li><a href="/Tile_and_Map_Functions#put_tile" title="wikilink">
+put_tile</a></li>
+<li><a href="/Misc_Functions#rand" title="wikilink"> rand</a></li>
+<li><a href="/Misc_Functions#random" title="wikilink"> random</a></li>
+<li><a href="/Sprite_Functions#reset_satb" title="wikilink">
+reset_satb</a></li>
+<li><a href="/Sprite_Functions#satb_update" title="wikilink">
+satb_update</a></li>
+<li><a href="/Tile_and_Map_Functions#scroll_disable" title="wikilink">
+scroll_disable</a></li>
+<li><a href="/Tile_and_Map_Functions#scroll" title="wikilink">
+scroll</a></li>
+<li><a href="/Palette_Functions#set_bgpal" title="wikilink">
+set_bgpal</a></li>
+<li><a href="/Palette_Functions#set_color" title="wikilink">
+set_color</a></li>
+<li><a href="/Palette_Functions#set_color_rgb" title="wikilink">
+set_color_rgb</a></li>
+<li><a href="/Font_Functions#set_font_addr" title="wikilink">
+set_font_addr</a></li>
+<li><a href="/Font_Functions#set_font_color" title="wikilink">
+set_font_color</a></li>
+<li><a href="/Font_Functions#set_font_pal" title="wikilink">
+set_font_pal</a></li>
+<li><a href="/Gamepad_Functions#set_joy_callback" title="wikilink">
+set_joy_callback</a></li>
+<li><a href="/Tile_and_Map_Functions#set_map_data" title="wikilink">
+set_map_data</a></li>
+<li><a href="/Video_Functions#set_screen_size" title="wikilink">
+set_screen_size</a></li>
+<li><a href="/Palette_Functions#set_sprpal" title="wikilink">
+set_sprpal</a></li>
+<li><a href="/Tile_and_Map_Functions#set_tile_data" title="wikilink">
+set_tile_data</a></li>
+<li><a href="/Video_Functions#set_xres" title="wikilink">
+set_xres</a></li>
+<li><a href="/Sprite_Functions#spr_ctrl" title="wikilink">
+spr_ctrl</a></li>
+<li><a href="/Sprite_Functions#spr_get_pal" title="wikilink">
+spr_get_pal</a></li>
+<li><a href="/Sprite_Functions#spr_get_pattern" title="wikilink">
+spr_get_pattern</a></li>
+<li><a href="/Sprite_Functions#spr_get_x" title="wikilink">
+spr_get_x</a></li>
+<li><a href="/Sprite_Functions#spr_get_y" title="wikilink">
+spr_get_y</a></li>
+<li><a href="/Sprite_Functions#spr_hide" title="wikilink">
+spr_hide</a></li>
+<li><a href="/Sprite_Functions#spr_pal" title="wikilink">
+spr_pal</a></li>
+<li><a href="/Sprite_Functions#spr_pattern" title="wikilink">
+spr_pattern</a></li>
+<li><a href="/Sprite_Functions#spr_pri" title="wikilink">
+spr_pri</a></li>
+<li><a href="/Sprite_Functions#spr_set" title="wikilink">
+spr_set</a></li>
+<li><a href="/Sprite_Functions#spr_show" title="wikilink">
+spr_show</a></li>
+<li><a href="/Sprite_Functions#spr_x" title="wikilink"> spr_x</a></li>
+<li><a href="/Sprite_Functions#spr_y" title="wikilink"> spr_y</a></li>
+<li><a href="/Misc_Functions#srand_/_srand32" title="wikilink"> srand /
+srand32</a></li>
+<li><a href="/String_Functions#strcat_/_strncat" title="wikilink"> strcat
+/ strncat</a></li>
+<li><a href="/String_Functions#strcmp_/_strncmp_/_memcmp"
+title="wikilink"> strcmp / strncmp</a></li>
+<li><a href="/String_Functions#strcpy_/_strncpy_/_memcpy"
+title="wikilink"> strcpy / strncpy</a></li>
+<li><a href="/Video_Functions#vram_addr" title="wikilink">
+vram_addr</a></li>
+<li><a href="/Video_Functions#vreg" title="wikilink"> vreg</a></li>
+<li><a href="/Video_Functions#vsync" title="wikilink"> vsync</a></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
