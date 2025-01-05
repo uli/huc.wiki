@@ -416,13 +416,132 @@ From Archaic Pixels
  [Transfer Y Register to Accumulator (TYA)](Transfer_Y_Register_to_Accumulator_(TYA))
 
 
+<css> .opcode_table {
 
+` color: black;`  
+` empty-cells: hide;`
+
+}
+
+.opcode_table td {
+
+` padding-left: 4px;`  
+` padding-right: 2px;`  
+` height: 30px;`  
+` background-color: #EEEEEE;`  
+` font-size: 16pt;`
+
+}
+
+.opcode_table td:nth-child(2n) { font-size: inherit; border-right-width:
+4px; border-right-color: white; border-right-style:solid; } </css>
+
+|  |  |  |  |  |  |  |  |  |  |
+|----|----|----|----|----|----|----|----|----|----|
+| [Quick Instruction Set List](Quick-Instruction-Set-List "wikilink") |  | [ Full Instruction Set](HuC6280-Instruction-Set "wikilink") |  |  |  |  |  |  |  |
+| [adc](/HuC6280-Instruction-Set#ADC_-_Add_with_Carry "wikilink") | [Add With Carry (ADC)](HuC6280-Instruction-Set#ADC_-_Add_with_Carry "wikilink") | [and](/HuC6280-Instruction-Set#AND_-_AND_Accumulator_with_Memory "wikilink") | [And Accumulator with Memory (AND)](HuC6280-Instruction-Set#AND_-_AND_Accumulator_with_Memory "wikilink") | [asl](HuC6280-Instruction-Set#ASL_-_Arithmetic_Shift_Left "wikilink") | [Accumulator Shift Left (ASL)](HuC6280-Instruction-Set#ASL_-_Arithmetic_Shift_Left "wikilink") | [bbri](HuC6280-Instruction-Set#BBRn_-_Branch_on_Bit_Reset_n "wikilink") | [Branch on Bit Reset (BBRi)](HuC6280-Instruction-Set#BBRn_-_Branch_on_Bit_Reset_n "wikilink") | [bbsi](HuC6280-Instruction-Set#BBSn_-_Branch_on_Bit_Set_n "wikilink") | [Branch on Bit Set (BBSi)](HuC6280-Instruction-Set#BBSn_-_Branch_on_Bit_Set_n "wikilink") |
+| [bcc](HuC6280-Instruction-Set#BCC_-_Branch_on_Carry_Clear "wikilink") | [Branch on Carry Clear (BCC)](HuC6280-Instruction-Set#BCC_-_Branch_on_Carry_Clear "wikilink") | [bcs](HuC6280-Instruction-Set#BCS_-_Branch_on_Carry_Set "wikilink") | [Branch on Carry Set (BCS)](HuC6280-Instruction-Set#BCS_-_Branch_on_Carry_Set "wikilink") | [beq](HuC6280-Instruction-Set#BEQ_-_Branch_on_Equal.28Zero_Set.29 "wikilink") | [Branch on Equal (BEQ)](HuC6280-Instruction-Set#BEQ_-_Branch_on_Equal.28Zero_Set.29 "wikilink") | [bit](HuC6280-Instruction-Set#BIT_-_Test_Memory_Bits_with_Accumulator "wikilink") | [Test Memory Bits against Accumulator (BIT)](HuC6280-Instruction-Set#BIT_-_Test_Memory_Bits_with_Accumulator "wikilink") | [bmi](HuC6280-Instruction-Set#BMI_-_Branch_on_Minus.28Negative_Set.29 "wikilink") | [Branch on Minus (BMI)](HuC6280-Instruction-Set#BMI_-_Branch_on_Minus.28Negative_Set.29 "wikilink") |
+| [bne](HuC6280-Instruction-Set#BNE_-_Branch_on_Not_Equal.28Zero_Clear.29 "wikilink") | [Branch on Not Equal (BNE)](HuC6280-Instruction-Set#BNE_-_Branch_on_Not_Equal.28Zero_Clear.29 "wikilink") | [bpl](HuC6280-Instruction-Set#BPL_-_Branch_on_Plus.28Negative_Clear.29 "wikilink") | [Branch on Plus (BPL)](HuC6280-Instruction-Set#BPL_-_Branch_on_Plus.28Negative_Clear.29 "wikilink") | [bra](HuC6280-Instruction-Set#BRA_-_Branch "wikilink") | [Branch Always (BRA)](HuC6280-Instruction-Set#BRA_-_Branch "wikilink") | [brk](HuC6280-Instruction-Set#BRK_-_Break "wikilink") | [Break (BRK)](HuC6280-Instruction-Set#BRK_-_Break "wikilink") | [bsr](HuC6280-Instruction-Set#BSR_-_Branch_to_Subroutine "wikilink") | [Branch to Subroutine (BSR)](HuC6280-Instruction-Set#BSR_-_Branch_to_Subroutine "wikilink") |
+| [bvc](HuC6280-Instruction-Set#BVC_-_Branch_on_Overflow_Clear "wikilink") | [Branch if Overflow Clear (BVC)](HuC6280-Instruction-Set#BVC_-_Branch_on_Overflow_Clear "wikilink") | [bvs](HuC6280-Instruction-Set#BVS_-_Branch_on_Overflow_Set "wikilink") | [Branch if Overflow Set (BVS)](HuC6280-Instruction-Set#BVS_-_Branch_on_Overflow_Set "wikilink") | [cla](HuC6280-Instruction-Set#CLA_-_Clear_Accumulator "wikilink") | [Clear Accumulator (CLA)](HuC6280-Instruction-Set#CLA_-_Clear_Accumulator "wikilink") | [clc](HuC6280-Instruction-Set#CLC_-_Clear_Carry_Flag "wikilink") | [Clear Carry Flag (CLC)](HuC6280-Instruction-Set#CLC_-_Clear_Carry_Flag "wikilink") | [cld](HuC6280-Instruction-Set#CLD_-_Clear_Decimal_Flag "wikilink") | [Clear Decimal Flag (CLD)](HuC6280-Instruction-Set#CLD_-_Clear_Decimal_Flag "wikilink") |
+| [cli](HuC6280-Instruction-Set#CLI_-_Clear_Interrupt_Flag "wikilink") | [Clear Interrupt Disable Flag (CLI)](HuC6280-Instruction-Set#CLI_-_Clear_Interrupt_Flag "wikilink") | [clv](HuC6280-Instruction-Set#CLV_-_Clear_Overflow_Flag "wikilink") | [Clear Overflow Flag (CLV)](HuC6280-Instruction-Set#CLV_-_Clear_Overflow_Flag "wikilink") | [clx](HuC6280-Instruction-Set#CLX_-_Clear_X "wikilink") | [Clear X Register (CLX)](HuC6280-Instruction-Set#CLX_-_Clear_X "wikilink") | [cly](HuC6280-Instruction-Set#CLY_-_Clear_Y "wikilink") | [Clear Y Register (CLY)](HuC6280-Instruction-Set#CLY_-_Clear_Y "wikilink") | [cmp](HuC6280-Instruction-Set#CMP_-_Compare_Accumulator_with_Memory "wikilink") | [Compare Accumulator with Memory (CMP)](HuC6280-Instruction-Set#CMP_-_Compare_Accumulator_with_Memory "wikilink") |
+| [cpx](HuC6280-Instruction-Set#CPX_-_Compare_X_with_Memory "wikilink") | [Compare X Register with Memory (CPX)](HuC6280-Instruction-Set#CPX_-_Compare_X_with_Memory "wikilink") | [cpy](HuC6280-Instruction-Set#CPY_-_Compare_Y_with_Memory "wikilink") | [Compare Y Register with Memory (CPY)](HuC6280-Instruction-Set#CPY_-_Compare_Y_with_Memory "wikilink") | [csh](HuC6280-Instruction-Set#CSH_-_Change_Speed_High "wikilink") | [Change Speed High (CSH)](HuC6280-Instruction-Set#CSH_-_Change_Speed_High "wikilink") | [csl](HuC6280-Instruction-Set#CSL_-_Change_Speed_Low "wikilink") | [Change Speed Low (CSL)](HuC6280-Instruction-Set#CSL_-_Change_Speed_Low "wikilink") | [dec](HuC6280-Instruction-Set#DEC_-_Decrement "wikilink") | [Decrement (DEC)](HuC6280-Instruction-Set#DEC_-_Decrement "wikilink") |
 
 
 
 
 
 # Compendium
+
+ 
+### PC Engine
+
+<table>
+<thead>
+<tr>
+<th><p>Consoles</p></th>
+<th><p>Integrated Circuits</p></th>
+<th><p>Internal Designs</p></th>
+<th><p>External Devices</p></th>
+<th><p>Modifications</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><a href="Consoles" title="wikilink">Consoles</a></p></td>
+<td><ul>
+<li><a href="HuC6260" title="wikilink">HuC6260</a> (VCE)</li>
+<li><a href="HuC6270" title="wikilink">HuC6270</a> (VDC)</li>
+<li><a href="HuC6280" title="wikilink">HuC6280</a> (CPU)</li>
+<li><a href="HuC6202" title="wikilink">HuC6202</a> (VPC) (Super Grafx
+only)</li>
+<li><a href="74157" title="wikilink">74157</a> (Gamepad Decoder IC)</li>
+<li><a href="74163" title="wikilink">74163</a> (Gamepad Turbo Feature
+IC)</li>
+<li><a href="MSM5205" title="wikilink">MSM5205</a> (ADPCM Decoder)</li>
+</ul></td>
+<td><ul>
+<li><a href="Memory_Map" title="wikilink">Memory Map</a></li>
+<li><a href="HuCard_Port" title="wikilink">HuCard Port</a></li>
+<li><a href="Expansion_Port" title="wikilink">Expansion Port</a></li>
+<li><a href="Controller_Port" title="wikilink">Controller Port</a></li>
+</ul></td>
+<td><ul>
+<li><a href="Controllers" title="wikilink">Controllers</a>
+<ul>
+<li><a href="Turbo_Pad" title="wikilink">Turbo Pad</a></li>
+<li><a href="Avenue_Pad_3" title="wikilink">Avenue Pad 3</a></li>
+<li><a href="Avenue_Pad_6" title="wikilink">Avenue Pad 6</a></li>
+<li><a href="Pachinko_Controller" title="wikilink">Pachinko
+Controller</a></li>
+</ul></li>
+<li><a href="HuCard" title="wikilink">HuCard</a></li>
+<li><a href="System_Card" title="wikilink">System Card</a></li>
+<li><a href="Arcade_Card" title="wikilink">Arcade Card</a></li>
+<li><a href="Super_CD·ROM²" title="wikilink">Super CD·ROM²</a></li>
+<li><a href="Memory_Backup_Devices" title="wikilink">Memory Backup
+Devices</a></li>
+</ul></td>
+<td><ul>
+<li><a href="http://www.gamesx.com/rgbadd/rgbturbo.htm">Add an RGB
+Output</a></li>
+<li><a href="http://www.multimods.com/SlotMod1.html">Add a Region
+Switch</a></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
+### PC-FX
+
+<table>
+<thead>
+<tr>
+<th><p>Integrated Circuits</p></th>
+<th><p>Development</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><ul>
+<li><a href="HuC6230" title="wikilink">HuC6230</a> (SOUNDBOX)</li>
+<li><a href="HuC6261" title="wikilink">HuC6261</a> (VCE)</li>
+<li><a href="HuC6270" title="wikilink">HuC6270</a> (VDC)</li>
+<li><a href="HuC6271" title="wikilink">HuC6271</a> (RAINBOW)</li>
+<li><a href="HuC6272" title="wikilink">HuC6272</a> (KING)</li>
+<li><a href="HuC6273" title="wikilink">HuC6273</a> (3D)</li>
+<li><a href="V810" title="wikilink">V810</a> (CPU)</li>
+<li><a href="MSM6258" title="wikilink">MSM6258</a> (ADPCM)</li>
+</ul></td>
+<td><ul>
+<li><a href="PC-FXGA" title="wikilink">PC-FXGA</a> (Development
+Kit)</li>
+<li><a href="PC-FX_BIOS" title="wikilink">PC-FX BIOS</a></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
+
 ## Hardware
 
 
