@@ -5,16 +5,16 @@
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void
-set_tile_data([color=#AA0000]char *tile_ex); [ 3.20+
+<th><p>void
+set_tile_data(char *tile_ex); [ 3.20+
 ]</p></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><p>[color=#00AA00]void
-set_tile_data([color=#AA0000]char *tile_data,
-[color=#0000AA]int nb_tile, [color=#AA0000]char
+<td><p>void
+set_tile_data(char *tile_data,
+int nb_tile, char
 *pal_ref);</p></td>
 </tr>
 <tr>
@@ -41,7 +41,7 @@ set_tile_data([color=#AA0000]char *tile_data,
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void load_tile([color=#0000AA]int
+<th><p>void load_tile(int
 vaddr);</p></th>
 </tr>
 </thead>
@@ -59,14 +59,14 @@ vaddr);</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void put_tile([color=#0000AA]int
-num, [color=#0000AA]int vaddr);</p></th>
+<th><p>void put_tile(int
+num, int vaddr);</p></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><p>[color=#00AA00]void put_tile([color=#0000AA]int
-num, [color=#AA0000]char x, [color=#AA0000]char
+<td><p>void put_tile(int
+num, char x, char
 y);</p></td>
 </tr>
 <tr>
@@ -83,9 +83,9 @@ y);</p></td>
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void
-map_put_tile([color=#AA0000]char x, [color=#AA0000]char
-y, [color=#AA0000]char tile); [ 3.20+ ]</p></th>
+<th><p>void
+map_put_tile(char x, char
+y, char tile); [ 3.20+ ]</p></th>
 </tr>
 </thead>
 <tbody>
@@ -106,8 +106,8 @@ y, [color=#AA0000]char tile); [ 3.20+ ]</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=#AA0000]char get_tile([color=#AA0000]char
-x, [color=#AA0000]char y); [ 1.5 - 3.11, RENAMED IN 3.20
+<th><p>char get_tile(char
+x, char y); [ 1.5 - 3.11, RENAMED IN 3.20
 ]</p></th>
 </tr>
 </thead>
@@ -126,8 +126,8 @@ x, [color=#AA0000]char y); [ 1.5 - 3.11, RENAMED IN 3.20
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]char
-map_get_tile([color=#AA0000]char x, [color=#AA0000]char
+<th><p>char
+map_get_tile(char x, char
 y); [ 3.20+ ]</p></th>
 </tr>
 </thead>
@@ -146,9 +146,9 @@ y); [ 3.20+ ]</p></th>
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void
-set_map_data([color=#AA0000]char *map,
-[color=#AA0000]char w, [color=#AA0000]char h);</p></th>
+<th><p>void
+set_map_data(char *map,
+char w, char h);</p></th>
 </tr>
 </thead>
 <tbody>
@@ -165,10 +165,10 @@ set_map_data([color=#AA0000]char *map,
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void load_map([color=#AA0000]char
-sx, [color=#AA0000]char sy, [color=#0000AA]int mx,
-[color=#0000AA]int my, [color=#AA0000]char w,
-[color=#AA0000]char h);</p></th>
+<th><p>void load_map(char
+sx, char sy, int mx,
+int my, char w,
+char h);</p></th>
 </tr>
 </thead>
 <tbody>
@@ -189,10 +189,10 @@ sx, [color=#AA0000]char sy, [color=#0000AA]int mx,
 <table>
 <thead>
 <tr>
-<th><p>[color=#00AA00]void scroll([color=#AA0000]char
-num, [color=#0000AA]int x, [color=#0000AA]int y,
-[color=#AA0000]char top, [color=#AA0000]char bottom,
-[color=#AA0000]char disp);</p></th>
+<th><p>void scroll(char
+num, int x, int y,
+char top, char bottom,
+char disp);</p></th>
 </tr>
 </thead>
 <tbody>
@@ -213,6 +213,6 @@ num, [color=#0000AA]int x, [color=#0000AA]int y,
 
 ## scroll_disable
 
-| \[color=#00AA00\]void scroll_disable(\[color=#AA0000\]char num); \[ 1.5+ \] |
+| void scroll_disable(char num); \[ 1.5+ \] |
 |----|
 | `    Disable scrolling for the screen window 'num'.` |
