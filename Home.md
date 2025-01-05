@@ -28,10 +28,10 @@ From Archaic Pixels
 
 
   
- [HuC Setup](HuC_Setup)
+ [HuC Setup](HuC-Setup)
 
   
- [Small C Info](Small_C_Info)
+ [Small C Info](Small-C-Info)
 
   
  [Pragmas](Pragmas)
@@ -43,7 +43,7 @@ From Archaic Pixels
 
 
   
- [Function Index](Function_Index)
+ [Function Index](Function-Index)
 
   
  [Full Function List](Full-Function-List)
@@ -52,51 +52,51 @@ From Archaic Pixels
 
 
   
- [Video Functions](Video_Functions)
+ [Video Functions](Video-Functions)
 
   
- [Palette Functions](Palette_Functions)
+ [Palette Functions](Palette-Functions)
 
   
- [Font Functions](Font_Functions)
+ [Font Functions](Font-Functions)
 
   
- [Text Output Functions](Text_Output_Functions)
+ [Text Output Functions](Text-Output-Functions)
 
   
- [String Functions](String_Functions)
-
-
-  
- [Tile and Map Functions](Tile_and_Map_Functions)
-
-  
- [Pixel Graphics Functions](Pixel_Graphics_Functions)
-
-  
- [Sprite Functions](Sprite_Functions)
-
-  
- [Gamepad Functions](Gamepad_Functions)
-
-  
- [Mouse Functions](Mouse_Functions)
+ [String Functions](String-Functions)
 
 
   
- [Backup RAM Functions](Backup_RAM_Functions)
+ [Tile and Map Functions](Tile-and-Map-Functions)
 
   
- [CDROM Functions](CDROM_Functions)
+ [Pixel Graphics Functions](Pixel-Graphics-Functions)
 
   
- [ADPCM Functions](ADPCM_Functions)
+ [Sprite Functions](Sprite-Functions)
 
   
- [Arcade Card Functions](Arcade_Card_Functions)
+ [Gamepad Functions](Gamepad-Functions)
 
   
- [Misc Functions](Misc_Functions)
+ [Mouse Functions](Mouse-Functions)
+
+
+  
+ [Backup RAM Functions](Backup-RAM-Functions)
+
+  
+ [CDROM Functions](CDROM-Functions)
+
+  
+ [ADPCM Functions](ADPCM-Functions)
+
+  
+ [Arcade Card Functions](Arcade-Card-Functions)
+
+  
+ [Misc Functions](Misc-Functions)
 
 
 
@@ -106,20 +106,20 @@ From Archaic Pixels
 
 
   
- [PCEAS Setup](PCEAS_Setup)
+ [PCEAS Setup](PCEAS-Setup)
 
   
- [Operand Syntax](Operand_Syntax)
+ [Operand Syntax](Operand-Syntax)
 
   
  [Pragmas](Pragmas)
 
 
   
- [PCEAS Startup File](PCEAS_Startup_File)
+ [PCEAS Startup File](PCEAS-Startup-File)
 
   
- [Magic Kit Macros](Magic_Kit_Macros)
+ [Magic Kit Macros](Magic-Kit-Macros)
 
 ### HuC6280 Instruction Set
 
@@ -559,6 +559,7 @@ A special thanks to (alphabetically):
 
 
 
+*  Bob Frasure
 
 *  Bt Garner
 
