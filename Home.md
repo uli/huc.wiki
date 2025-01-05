@@ -3,77 +3,21 @@
 ### Setup
 
 
-  
- [HuC Setup](HuC-Setup)
-
-  
- [Small C Info](Small-C-Info)
-
-  
- [Pragmas](Pragmas)
-
-  
- [HuC Header File](HuC-Header-File)
+|   |   |   |   |
+|---|---|---|---|
+| [HuC Setup](HuC-Setup) | [Small C Info](Small-C-Info) | [Pragmas](Pragmas) | [HuC Header File](HuC-Header-File) |
 
 ### Functions
-
-
-  
- [Function Index](Function-Index)
-
-  
- [Full Function List](Full-Function-List)
+ 
 
 
 
-
-  
- [Video Functions](Video-Functions)
-
-  
- [Palette Functions](Palette-Functions)
-
-  
- [Font Functions](Font-Functions)
-
-  
- [Text Output Functions](Text-Output-Functions)
-
-  
- [String Functions](String-Functions)
-
-
-  
- [Tile and Map Functions](Tile-and-Map-Functions)
-
-  
- [Pixel Graphics Functions](Pixel-Graphics-Functions)
-
-  
- [Sprite Functions](Sprite-Functions)
-
-  
- [Gamepad Functions](Gamepad-Functions)
-
-  
- [Mouse Functions](Mouse-Functions)
-
-
-  
- [Backup RAM Functions](Backup-RAM-Functions)
-
-  
- [CDROM Functions](CDROM-Functions)
-
-  
- [ADPCM Functions](ADPCM-Functions)
-
-  
- [Arcade Card Functions](Arcade-Card-Functions)
-
-  
- [Misc Functions](Misc-Functions)
-
+|  |  |  |  |  |    
+|------------------------------------|----------------------------------------|----------------------------------|-----------------------------------------------|--------------------------------------|
+ | [Function Index](Function-Index) |  [Full Function List](Full-Function-List) | | | |
+ | [Video Functions](Video-Functions) | [Palette Functions](Palette-Functions) | [Font Functions](Font-Functions) | [Text Output Functions](Text-Output-Functions) | [String Functions](String-Functions) |
+| [Tile and Map Functions](Tile-and-Map-Functions) | [Pixel Graphics Functions](Pixel-Graphics-Functions) | [Sprite Functions](Sprite-Functions) | [Gamepad Functions](Gamepad-Functions) | [Mouse Functions](Mouse-Functions) |
+| [Backup RAM Functions](Backup-RAM-Functions) | [CDROM Functions](CDROM-Functions) | [ADPCM Functions](ADPCM-Functions) | [Arcade Card Functions](Arcade-Card-Functions) | [Misc Functions](Misc-Functions) |
 
 
 
@@ -254,80 +198,21 @@ Kit)</li>
 A special thanks to (alphabetically):
 
 
+|          |          |        |
+|-----------------------|------------------------|------------------------|
+| Bob Frasure          | David Michel           | Nimai Malle           |
+| Bt Garner            | David Shadoff          | Nodtveidt             |
+| Charles MacDonald    | Emanuel Schleussinger  | Olivier Jolly         |
+| Chris Covell         | Gravis                 | Paul Clifford         |
+| John Yu              | Jens Chr. Restmeier    | Ryphecha              |
+| Luke Sandel          | MooZ                   | Tomaitheous           |
+| NFG                  |                        |                        |
 
-*  Bob Frasure
-
-*  Bt Garner
-
-*  Charles MacDonald
-
-*  Chris Covell
-
-*  David Michel
-
-*  David Shadoff
-
-*  Emanuel Schleussinger
-
-*  Gravis
-
-*  Jens Chr. Restmeier
-
-*  John Yu
-
-*  Luke Sandel
-
-*  MooZ
-
-*  NFG
-
-*  Nimai Malle
-
-*  Nodtveidt
-
-*  Olivier Jolly
-
-*  Paul Clifford
-
-*  Ryphecha
-
-*  Tomaitheous
 
 
 
 
 And everyone that has helped keep the PC Engine alive.
 
-
-<!-- 
-NewPP limit report
-Cached time: 20210922233824
-Cache expiry: 86400
-Dynamic content: false
-CPU time usage: 0.293 seconds
-Real time usage: 0.313 seconds
-Preprocessor visited node count: 65/1000000
-Preprocessor generated node count: 170/1000000
-Post‐expand include size: 48497/2097152 bytes
-Template argument size: 0/2097152 bytes
-Highest expansion depth: 4/40
-Expensive parser function count: 0/100
--->
-<!-- 
-Transclusion expansion time report (%,ms,calls,template)
-100.00%   36.513      1 - -total
- 60.75%   22.183      1 - Game_Development
- 38.15%   13.930      1 - Compendium
- 33.71%   12.310      1 - PCEAS
- 23.60%    8.616      1 - HuC6280_Instruction_Set_Table
- 17.94%    6.551      1 - Hardware
- 17.86%    6.523      1 - HuC
-  7.79%    2.845      2 - Fancy_Table_Style
-  6.72%    2.455      1 - Styled_Table
-  5.61%    2.047      1 - Emulation
--->
-<!-- Saved in parser cache with key ap2:pcache:idhash:1-0!*!0!!en!5!* and timestamp 20210922233823 and revision id 13447
- -->
  
-						Retrieved from "[http://archaicpixels.com/index.php?title=Main_Page&amp;oldid=13447](http://archaicpixels.com/index.php?title=Main_Page&amp;oldid=13447)"					
  
